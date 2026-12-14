@@ -1,0 +1,2789 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Toán 12 · Chương III · Bài tập cuối chương III (Pro LMS v2.1)</title>
+  <script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      processEscapes: true
+    },
+    options: {
+      skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code'],
+      ignoreHtmlClass: 'no-mathjax'
+    },
+    chtml: { scale: 1 },
+    startup: { typeset: true }
+  };
+  </script>
+  <script id="MathJax-script" async="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --bg-950: #f1f5f9;
+      --bg-900: #e2e8f0;
+      --bg-850: #ffffff;
+      --bg-800: #f8fafc;
+      --bg-700: #e2e8f0;
+      --sky-300: #0369a1;
+      --sky-400: #0284c7;
+      --sky-500: #0ea5e9;
+      --sky-600: #0369a1;
+      --teal-600: #0d9488;
+      --orange-600: #ea580c;
+      --orange-bg: #fff7ed;
+      --orange-bd: #fdba74;
+      --gold-600: #b45309;
+      --gold-bg: #fefce8;
+      --gold-bd: #fde047;
+      --kn-blue-bg: #f0f9ff;
+      --kn-blue-bd: #7dd3fc;
+      --emerald-300: #047857;
+      --emerald-400: #059669;
+      --emerald-bg: #ecfdf5;
+      --emerald-bd: #6ee7b7;
+      --violet-600: #6d28d9;
+      --violet-bg: #f5f3ff;
+      --violet-bd: #c4b5fd;
+      --rose-300: #be123c;
+      --rose-400: #e11d48;
+      --rose-bg: #fff1f2;
+      --rose-bd: #fda4af;
+      --text-main: #1e293b;
+      --text-sub: #475569;
+      --text-muted: #64748b;
+      --border-soft: rgba(15, 23, 42, 0.09);
+      --border-sky: rgba(3, 105, 161, 0.2);
+      --card-bg: #ffffff;
+      --card-shadow: 0 2px 12px rgba(15, 23, 42, 0.05);
+      --topbar-bg: rgba(255, 255, 255, 0.92);
+      --sidebar-bg: #ffffff;
+      --sidebar-hover: #f1f5f9;
+      --sidebar-active: #e0f2fe;
+      --surface-inset: #f8fbff;
+      --heading-ink: #0f172a;
+      --badge-bg: #e0f2fe;
+      --badge-ink: #0369a1;
+      --badge-alt-bg: #ccfbf1;
+      --badge-alt-ink: #0f766e;
+      --sidebar-w: 284px;
+    }
+
+    body.dark-theme {
+      --bg-950: #060a14;
+      --bg-900: #0b1120;
+      --bg-850: #0f172a;
+      --bg-800: #131c31;
+      --bg-700: #1e293b;
+      --sky-300: #7dd3fc;
+      --sky-400: #38bdf8;
+      --sky-500: #0ea5e9;
+      --sky-600: #0284c7;
+      --teal-600: #14b8a6;
+      --orange-600: #fb923c;
+      --orange-bg: rgba(234, 88, 12, 0.13);
+      --orange-bd: rgba(251, 146, 60, 0.35);
+      --gold-600: #fcd34d;
+      --gold-bg: rgba(234, 179, 8, 0.12);
+      --gold-bd: rgba(250, 204, 21, 0.32);
+      --kn-blue-bg: rgba(14, 165, 233, 0.13);
+      --kn-blue-bd: rgba(56, 189, 248, 0.32);
+      --emerald-300: #6ee7b7;
+      --emerald-400: #34d399;
+      --emerald-bg: rgba(16, 185, 129, 0.13);
+      --emerald-bd: rgba(52, 211, 153, 0.32);
+      --violet-600: #c4b5fd;
+      --violet-bg: rgba(124, 58, 237, 0.15);
+      --violet-bd: rgba(167, 139, 250, 0.35);
+      --rose-300: #fda4af;
+      --rose-400: #fb7185;
+      --rose-bg: rgba(225, 29, 72, 0.13);
+      --rose-bd: rgba(251, 113, 133, 0.35);
+      --text-main: #e2e8f0;
+      --text-sub: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-soft: rgba(148, 163, 184, 0.14);
+      --border-sky: rgba(56, 189, 248, 0.22);
+      --card-bg: #0f172a;
+      --card-shadow: 0 6px 24px rgba(0, 0, 0, 0.42);
+      --topbar-bg: rgba(11, 17, 32, 0.9);
+      --sidebar-bg: #0b1120;
+      --sidebar-hover: rgba(30, 41, 59, 0.72);
+      --sidebar-active: rgba(14, 165, 233, 0.18);
+      --surface-inset: #090f1d;
+      --heading-ink: #f8fafc;
+      --badge-bg: rgba(14, 165, 233, 0.16);
+      --badge-ink: #7dd3fc;
+      --badge-alt-bg: rgba(20, 184, 166, 0.16);
+      --badge-alt-ink: #5eead4;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background-color: var(--bg-950);
+      color: var(--text-main);
+      font-family: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+      line-height: 1.58;
+      min-height: 100vh;
+      overflow-x: hidden;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    mjx-container { max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+    .hidden { display: none !important; }
+
+    .app-shell { display: flex; min-height: 100vh; width: 100%; }
+
+    .lms-sidebar {
+      width: var(--sidebar-w);
+      flex-shrink: 0;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      background: var(--sidebar-bg);
+      border-right: 1px solid var(--border-soft);
+      display: flex;
+      flex-direction: column;
+      z-index: 50;
+      transition: width 0.22s ease, transform 0.24s ease;
+    }
+    body.sidebar-collapsed .lms-sidebar { width: 74px; }
+
+    .sb-top {
+      padding: 14px 14px 12px;
+      border-bottom: 1px solid var(--border-soft);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .sb-brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-badge {
+      width: 38px; height: 38px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, #0284c7, #0d9488);
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 13px; color: #fff;
+      box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+      flex-shrink: 0;
+    }
+    .sb-brand-txt { min-width: 0; }
+    .sb-brand-title {
+      font-size: 13.5px; font-weight: 800; color: var(--heading-ink);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .sb-brand-sub {
+      font-size: 11px; color: var(--text-muted);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .sb-collapse-btn {
+      width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--border-soft);
+      background: var(--bg-800); color: var(--text-sub);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 13px; flex-shrink: 0;
+      transition: all 0.15s ease;
+    }
+    .sb-collapse-btn:hover { border-color: var(--sky-400); color: var(--sky-400); }
+
+    body.sidebar-collapsed .sb-brand-txt,
+    body.sidebar-collapsed .sb-progress-card,
+    body.sidebar-collapsed .sb-group-title,
+    body.sidebar-collapsed .sb-nav-label,
+    body.sidebar-collapsed .sb-nav-meta,
+    body.sidebar-collapsed .sb-foot-full { display: none; }
+    body.sidebar-collapsed .sb-top { justify-content: center; padding: 14px 8px; flex-direction: column; gap: 8px; }
+    body.sidebar-collapsed .sb-nav-btn { justify-content: center; padding: 10px 0; }
+    body.sidebar-collapsed .sb-nav-btn::before { left: 2px; }
+    body.sidebar-collapsed .sb-foot-mini { display: flex; }
+
+    .sb-progress-card {
+      margin: 12px 12px 6px;
+      padding: 12px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--kn-blue-bg), var(--surface-inset));
+      border: 1px solid var(--kn-blue-bd);
+    }
+    .sb-prog-head {
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 11.5px; font-weight: 700; color: var(--sky-300); margin-bottom: 6px;
+    }
+    .sb-prog-track { height: 7px; border-radius: 999px; background: var(--bg-900); overflow: hidden; }
+    .sb-prog-fill {
+      height: 100%; width: 0%;
+      background: linear-gradient(90deg, #0284c7, #0d9488);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+    .sb-stats-row { display: flex; gap: 6px; margin-top: 9px; }
+    .sb-stat-pill {
+      flex: 1; padding: 4px 7px; border-radius: 8px;
+      background: var(--card-bg); border: 1px solid var(--border-soft);
+      font-size: 11px; font-weight: 700; color: var(--text-sub);
+      display: flex; align-items: center; justify-content: center; gap: 4px;
+      white-space: nowrap;
+    }
+
+    .sb-scroll { flex: 1; overflow-y: auto; padding: 6px 10px 12px; }
+    .sb-group-title {
+      font-size: 10.5px; font-weight: 800; letter-spacing: 0.07em;
+      text-transform: uppercase; color: var(--text-muted);
+      padding: 12px 10px 5px;
+    }
+    .sb-nav-btn {
+      position: relative; width: 100%; border: 0; background: transparent;
+      color: var(--text-sub); font: inherit; font-size: 13px; font-weight: 600;
+      padding: 9px 10px 9px 12px; border-radius: 10px;
+      display: flex; align-items: center; gap: 10px;
+      cursor: pointer; text-align: left; margin-bottom: 2px;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .sb-nav-btn:hover { background: var(--sidebar-hover); color: var(--heading-ink); }
+    .sb-nav-btn.active { background: var(--sidebar-active); color: var(--sky-300); font-weight: 700; }
+    .sb-nav-btn.active::before {
+      content: ""; position: absolute; left: 0; top: 7px; bottom: 7px;
+      width: 3.5px; border-radius: 0 4px 4px 0; background: var(--sky-500);
+    }
+    .sb-nav-ico { font-size: 15px; width: 20px; text-align: center; flex-shrink: 0; }
+    .sb-nav-label { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sb-nav-meta { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .sb-chip {
+      font-size: 10.5px; font-weight: 700; padding: 1.5px 6px; border-radius: 999px;
+      background: var(--bg-900); color: var(--text-sub);
+    }
+    .sb-chip.done { background: var(--emerald-bg); color: var(--emerald-300); border: 1px solid var(--emerald-bd); }
+    .sb-check {
+      width: 18px; height: 18px; border-radius: 50%;
+      display: inline-flex; align-items: center; justify-content: center;
+      font-size: 10.5px; font-weight: 900; background: var(--emerald-400); color: #fff;
+    }
+
+    .sb-footer {
+      border-top: 1px solid var(--border-soft);
+      padding: 10px 12px 12px;
+      background: var(--sidebar-bg);
+      display: flex; flex-direction: column; gap: 7px;
+    }
+    .sb-util-row { display: flex; gap: 6px; }
+    .pill-group {
+      flex: 1; display: flex; align-items: center; gap: 2px;
+      background: var(--bg-800); padding: 3px; border-radius: 9px;
+      border: 1px solid var(--border-soft);
+    }
+    .pill-group button {
+      flex: 1; border: 0; border-radius: 7px; padding: 5px 6px;
+      font: inherit; font-size: 11.5px; font-weight: 700;
+      cursor: pointer; background: transparent; color: var(--text-muted);
+      transition: all 0.15s ease;
+    }
+    .pill-group button.active { background: var(--sky-600); color: #fff; }
+    .sb-foot-mini { display: none; flex-direction: column; align-items: center; gap: 6px; }
+    .sb-mini-btn {
+      width: 40px; height: 36px; border-radius: 9px;
+      border: 1px solid var(--border-soft); background: var(--bg-800);
+      color: var(--text-main); cursor: pointer; font-size: 15px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .sb-mini-btn:hover { border-color: var(--sky-400); }
+
+    .sidebar-backdrop {
+      position: fixed; inset: 0; background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(2px); z-index: 45;
+    }
+
+    .workspace { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .main-topbar {
+      position: sticky; top: 0; z-index: 35; height: 58px;
+      background: var(--topbar-bg); backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 0 22px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .topbar-left { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .mobile-menu-btn {
+      display: none; width: 36px; height: 36px; border-radius: 9px;
+      border: 1px solid var(--border-soft); background: var(--card-bg);
+      color: var(--heading-ink); font-size: 17px; cursor: pointer;
+      align-items: center; justify-content: center; flex-shrink: 0;
+    }
+    .breadcrumb {
+      display: flex; align-items: center; gap: 7px; font-size: 13px; color: var(--text-muted);
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .breadcrumb b { color: var(--heading-ink); font-weight: 700; }
+    .topbar-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; flex-wrap: wrap; }
+
+    .main-content {
+      flex: 1; width: 100%; max-width: 1120px; margin: 0 auto;
+      padding: 20px 24px 44px; display: flex; flex-direction: column; gap: 16px;
+    }
+
+    .glass-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--card-shadow);
+      border-radius: 16px;
+    }
+    .btn {
+      border: 0; border-radius: 10px; padding: 8px 14px;
+      font: inherit; font-size: 13px; font-weight: 600; cursor: pointer;
+      transition: all 0.16s ease;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    }
+    .btn:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid var(--sky-400); outline-offset: 2px;
+    }
+    .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 8px; }
+    .btn-primary { background: var(--sky-600); color: #fff; }
+    .btn-primary:hover { filter: brightness(1.06); }
+    .btn-grad { background: linear-gradient(90deg, #0284c7, #0d9488); color: #fff; }
+    .btn-grad:hover { filter: brightness(1.06); }
+    .btn-dark { background: var(--bg-800); color: var(--text-sub); border: 1px solid var(--border-soft); }
+    .btn-dark:hover { color: var(--heading-ink); border-color: var(--sky-400); }
+    .btn-soft { background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd); }
+    .btn-soft:hover { filter: brightness(0.97); }
+    .btn-pdf { background: linear-gradient(90deg, #059669, #0284c7); color: #fff; }
+    .btn-danger-soft { background: var(--rose-bg); color: var(--rose-300); border: 1px solid var(--rose-bd); }
+
+    #mjNotice, #ttsNotice {
+      display: none; padding: 9px 14px; border-radius: 10px;
+      background: var(--orange-bg); border: 1px solid var(--orange-bd);
+      color: var(--orange-600); font-size: 13px;
+    }
+
+    .lesson-hero {
+      padding: 18px 22px; border-top: 4px solid var(--sky-600);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 6px; }
+    .badge {
+      padding: 3px 10px; border-radius: 999px; font-size: 11.5px; font-weight: 700;
+      background: var(--badge-bg); color: var(--badge-ink); border: 1px solid var(--kn-blue-bd);
+    }
+    .badge-alt { background: var(--badge-alt-bg); color: var(--badge-alt-ink); border-color: var(--emerald-bd); }
+    .lesson-h1 { font-size: 21px; font-weight: 800; color: var(--heading-ink); }
+    .lesson-goal { font-size: 13.5px; color: var(--text-sub); margin-top: 4px; }
+    .view-stack { display: flex; flex-direction: column; gap: 14px; }
+
+    .video-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+    .sgk-card { padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .sgk-step-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .sgk-pill { padding: 4px 10px; border-radius: 8px; font-size: 11px; font-weight: 800; text-transform: uppercase; }
+    .pill-warm { background: var(--orange-bg); color: var(--orange-600); border: 1px solid var(--orange-bd); }
+    .pill-sec { background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd); }
+    .pill-trap { background: var(--rose-bg); color: var(--rose-300); border: 1px solid var(--rose-bd); }
+
+    .sgk-box { border-radius: 12px; padding: 14px 16px; font-size: 14px; line-height: 1.68; background: var(--surface-inset); border: 1px solid var(--border-soft); }
+    .sgk-box.warm-box { background: var(--orange-bg); border: 1px solid var(--orange-bd); border-left: 5px solid var(--orange-600); }
+    .sgk-box.key-rule { background: var(--kn-blue-bg); border: 1.5px solid var(--kn-blue-bd); border-left: 5px solid var(--sky-600); }
+    .sgk-box.note-box { background: var(--violet-bg); border: 1px solid var(--violet-bd); border-left: 5px solid var(--violet-600); }
+    .sgk-box.prac-box { background: var(--emerald-bg); border: 1px solid var(--emerald-bd); border-left: 5px solid var(--emerald-400); }
+    .sgk-box.trap-box { background: var(--rose-bg); border: 1px solid var(--rose-bd); border-left: 5px solid var(--rose-400); }
+    .sgk-box-title { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 6px; }
+    .sgk-box.warm-box .sgk-box-title { color: var(--orange-600); }
+    .sgk-box.key-rule .sgk-box-title { color: var(--sky-300); }
+    .sgk-box.note-box .sgk-box-title { color: var(--violet-600); }
+    .sgk-box.prac-box .sgk-box-title { color: var(--emerald-300); }
+    .sgk-box.trap-box .sgk-box-title { color: var(--rose-300); }
+    .sgk-reveal { margin-top: 10px; padding: 11px 13px; border-radius: 10px; background: var(--card-bg); border: 1px dashed var(--sky-400); font-size: 13.5px; color: var(--text-main); }
+
+    .theory-card { padding: 18px 20px; border-left: 5px solid var(--sky-600); }
+    .theory-card h3 { font-size: 16px; font-weight: 800; color: var(--sky-300); margin-bottom: 8px; }
+    .formula-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13.5px; }
+    .formula-table th, .formula-table td { border: 1px solid var(--border-sky); padding: 9px 11px; text-align: left; }
+    .formula-table th { background: var(--kn-blue-bg); color: var(--sky-300); font-weight: 800; }
+
+    .bug-step-btn {
+      width: 100%; text-align: left; padding: 10px 13px; border-radius: 10px;
+      border: 1.5px solid var(--border-soft); background: var(--card-bg);
+      color: var(--text-main); font: inherit; font-size: 13.5px; cursor: pointer;
+      margin-top: 7px; transition: all 0.15s ease;
+    }
+    .bug-step-btn:hover { border-color: var(--sky-400); background: var(--kn-blue-bg); }
+    .bug-step-btn.ok { border-color: var(--emerald-400); background: var(--emerald-bg); color: var(--emerald-300); font-weight: 700; }
+    .bug-step-btn.bad { border-color: var(--rose-400); background: var(--rose-bg); color: var(--rose-300); }
+
+    .sim-card { padding: 18px 20px; }
+    .sim-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+    .sim-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(295px, 1fr); gap: 16px; align-items: start; }
+    .stage-wrap { position: relative; height: 460px; width: 100%; background: var(--surface-inset); border: 1.5px solid var(--border-sky); border-radius: 14px; overflow: hidden; }
+    .stage-wrap canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+    .sim-panel { display: flex; flex-direction: column; gap: 10px; }
+    .ctrl-box { background: var(--surface-inset); border: 1px solid var(--border-sky); border-radius: 12px; padding: 10px 12px; }
+    .ctrl-label { display: flex; justify-content: space-between; font-size: 12.5px; color: var(--text-sub); margin-bottom: 4px; }
+    .ctrl-label b { color: var(--sky-300); font-variant-numeric: tabular-nums; }
+    .ctrl-box input[type="range"] { width: 100%; accent-color: var(--sky-600); cursor: pointer; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    .readout-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .readout-item { background: var(--kn-blue-bg); border: 1px solid var(--kn-blue-bd); border-radius: 10px; padding: 8px 10px; }
+    .readout-item small { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 2px; }
+    .readout-item b { font-size: 13px; color: var(--heading-ink); font-variant-numeric: tabular-nums; }
+    .sim-note { background: var(--emerald-bg); border: 1px solid var(--emerald-bd); border-radius: 10px; padding: 9px 11px; font-size: 12.5px; color: var(--emerald-300); }
+
+    .missions-box {
+      margin-top: 14px; padding: 14px 16px; border-radius: 14px;
+      background: var(--gold-bg); border: 1px solid var(--gold-bd);
+    }
+    .mission-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+    .mission-item {
+      padding: 11px 12px; border-radius: 11px; background: var(--card-bg);
+      border: 1.5px solid var(--border-soft); font-size: 12.5px; line-height: 1.5;
+      transition: all 0.2s ease;
+    }
+    .mission-item.done { border-color: var(--emerald-400); background: var(--emerald-bg); }
+    .mission-status {
+      font-size: 11px; font-weight: 800; text-transform: uppercase;
+      color: var(--gold-600); margin-bottom: 4px;
+    }
+    .mission-item.done .mission-status { color: var(--emerald-300); }
+
+    .ex-card { padding: 18px 20px; }
+    .ex-title { font-size: 15px; font-weight: 800; color: var(--emerald-300); margin-bottom: 6px; }
+    .ex-prob { font-size: 14.5px; color: var(--heading-ink); margin-bottom: 10px; }
+    .hint-bar { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+    .hint-box {
+      margin-top: 9px; padding: 10px 13px; border-radius: 10px;
+      background: var(--gold-bg); border: 1px solid var(--gold-bd);
+      font-size: 13.5px; color: var(--text-main);
+    }
+    .ex-sol {
+      margin-top: 9px; background: var(--surface-inset); border-left: 4px solid var(--emerald-400);
+      border-radius: 10px; padding: 12px 14px; font-size: 14px; color: var(--text-main); line-height: 1.7;
+    }
+
+    .drill-card { padding: 20px 22px; display: flex; flex-direction: column; gap: 14px; }
+    .drill-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    .drill-stats { display: flex; gap: 8px; flex-wrap: wrap; }
+    .drill-stat {
+      padding: 5px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 700;
+      background: var(--kn-blue-bg); color: var(--sky-300); border: 1px solid var(--kn-blue-bd);
+    }
+
+    .q-card { padding: 18px 20px; }
+    .q-prompt { font-size: 15px; color: var(--heading-ink); font-weight: 600; margin-bottom: 12px; }
+    .opt-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .opt-btn {
+      text-align: left; padding: 11px 13px; border-radius: 11px;
+      background: var(--surface-inset); border: 1.5px solid var(--border-sky);
+      color: var(--text-main); font: inherit; font-size: 14px; cursor: pointer;
+    }
+    .opt-btn:hover { border-color: var(--sky-400); background: var(--kn-blue-bg); }
+    .opt-btn.selected { border-color: var(--sky-600); background: var(--kn-blue-bg); color: var(--sky-300); font-weight: 700; }
+    .opt-btn.correct { border-color: var(--emerald-400); background: var(--emerald-bg); color: var(--emerald-300); font-weight: 700; }
+    .opt-btn.wrong { border-color: var(--rose-400); background: var(--rose-bg); color: var(--rose-300); }
+
+    .vocab-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(275px, 1fr)); gap: 12px; }
+    .vocab-card { padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+    .vocab-en { font-size: 15.5px; font-weight: 800; color: var(--sky-400); }
+    .vocab-ipa { font-size: 12px; color: var(--text-muted); font-family: ui-monospace, monospace; }
+    .vocab-vi { font-size: 14.5px; font-weight: 700; color: var(--heading-ink); margin-top: 2px; }
+    .vocab-def { font-size: 13.5px; color: var(--text-sub); line-height: 1.55; }
+    .tts-btns { display: flex; gap: 6px; margin-top: 4px; }
+
+    .timer-display { font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--sky-300); background: var(--kn-blue-bg); border: 1.5px solid var(--kn-blue-bd); padding: 6px 14px; border-radius: 10px; }
+    .score-banner { padding: 16px 20px; background: var(--emerald-bg); border: 1.5px solid var(--emerald-bd); border-radius: 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+    .tf-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 10px; background: var(--surface-inset); border: 1px solid var(--border-sky); margin-top: 8px; }
+    .tf-row.ok { border-color: var(--emerald-400); background: var(--emerald-bg); }
+    .tf-row.bad { border-color: var(--rose-400); background: var(--rose-bg); }
+    .tf-btn { padding: 5px 11px; border-radius: 8px; border: 1.5px solid var(--border-sky); background: var(--card-bg); color: var(--text-sub); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+    .tf-btn.sel { background: var(--sky-600); color: #fff; border-color: var(--sky-600); }
+    .sa-input { width: 180px; padding: 8px 12px; border-radius: 10px; border: 1.5px solid var(--border-sky); background: var(--surface-inset); color: var(--heading-ink); font: inherit; font-size: 15px; font-weight: 700; }
+
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 100;
+      background: rgba(15, 23, 42, 0.72); backdrop-filter: blur(4px);
+      display: flex; flex-direction: column; align-items: center;
+      padding: 18px; overflow-y: auto;
+    }
+    .pdf-modal-bar {
+      width: 100%; max-width: 820px; background: #0f172a; color: #f8fafc;
+      padding: 12px 16px; border-radius: 14px 14px 0 0;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .pdf-tip {
+      width: 100%; max-width: 820px; background: #fefce8; color: #854d0e;
+      border-left: 4px solid #eab308; padding: 8px 14px; font-size: 12.5px;
+    }
+    #printSheet {
+      width: 100%; max-width: 820px; background: #ffffff; color: #0f172a;
+      padding: 26px 32px; border-radius: 0 0 14px 14px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      font-size: 13.5px; line-height: 1.6;
+    }
+    #printSheet h1 { font-size: 18px; color: #0369a1; border-bottom: 2px solid #0284c7; padding-bottom: 6px; margin-bottom: 12px; }
+    #printSheet h2 { font-size: 14.5px; color: #0f766e; margin: 14px 0 6px; }
+    #printSheet table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 13px; }
+    #printSheet th, #printSheet td { border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; }
+    #printSheet th { background: #f0f9ff; color: #0369a1; }
+
+    .confirm-box {
+      margin: auto; width: 100%; max-width: 400px;
+      background: var(--card-bg); color: var(--text-main);
+      border: 1px solid var(--border-sky); border-radius: 16px;
+      padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+    }
+
+    @media print {
+      body { background: #ffffff !important; color: #0f172a !important; }
+      .app-shell, .pdf-modal-bar, .pdf-tip, #resetModal { display: none !important; }
+      .modal-overlay { position: static !important; background: #fff !important; padding: 0 !important; display: block !important; overflow: visible !important; }
+      #printSheet { max-width: 100% !important; box-shadow: none !important; border-radius: 0 !important; padding: 10px 14px !important; }
+    }
+
+    @media (max-width: 980px) {
+      .lms-sidebar {
+        position: fixed; left: 0; top: 0; bottom: 0;
+        transform: translateX(-100%);
+        width: 284px !important;
+      }
+      body.mobile-nav-open .lms-sidebar { transform: translateX(0); }
+      .mobile-menu-btn { display: flex; }
+      .sb-collapse-btn { display: none; }
+      .sim-grid, .opt-grid, .mission-grid { grid-template-columns: 1fr; }
+      .main-content { padding: 16px 14px 36px; }
+    }
+
+    .topbar-lang { display:inline-flex; align-items:center; gap:2px; background:var(--surface-inset); border:1px solid var(--border-sky); border-radius:10px; padding:3px; flex-shrink:0; }
+    .topbar-lang button { border:0; background:transparent; color:var(--text-muted); font:inherit; font-size:12px; font-weight:800; padding:4px 9px; border-radius:7px; cursor:pointer; transition:all 0.15s; white-space:nowrap; }
+    .topbar-lang button.active { background:var(--sky-600); color:#fff; }
+    .v21-video-grid { display:grid; grid-template-columns:minmax(0, 1.65fr) minmax(260px, 1fr); gap:14px; align-items:start; margin-top:12px; }
+    @media (max-width: 860px) { .v21-video-grid { grid-template-columns:1fr; } }
+    .v21-video-stage { position:relative; width:100%; aspect-ratio:16/9; border-radius:14px; overflow:hidden; background:linear-gradient(135deg, #0f172a, #1e293b); border:1px solid var(--border-sky); display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:18px; color:#f8fafc; }
+    .v21-video-stage iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+    .v21-placeholder-ico { width:56px; height:40px; border-radius:12px; background:#ef4444; color:#fff; display:flex; align-items:center; justify-content:center; font-size:20px; margin-bottom:10px; box-shadow:0 8px 20px rgba(239,68,68,0.35); }
+    .v21-chapter-panel { background:var(--surface-inset); border:1px solid var(--border-soft); border-radius:14px; padding:12px; }
+    .vid-add-form { display:flex; flex-direction:column; gap:7px; margin-bottom:10px; padding-bottom:10px; border-bottom:1px solid var(--border-soft); }
+    .vid-inp { width:100%; padding:8px 10px; border-radius:8px; border:1px solid var(--border-sky); background:var(--bg-850); color:var(--heading-ink); font:inherit; font-size:12.5px; box-sizing:border-box; }
+    .vid-add-btn { width:100%; padding:8px 12px; border:0; border-radius:9px; background:linear-gradient(135deg, #0284c7, #0d9488); color:#fff; font:inherit; font-size:12.5px; font-weight:800; cursor:pointer; transition:opacity 0.15s; }
+    .vid-add-btn:hover { opacity:0.92; }
+    .vid-export-btn { padding:6px 12px; border:0; border-radius:9px; background:#059669; color:#fff; font:inherit; font-size:12px; font-weight:700; cursor:pointer; }
+    .vid-export-btn:hover { opacity:0.92; }
+    .vid-item { display:flex; align-items:center; justify-content:space-between; gap:6px; padding:8px 10px; border-radius:9px; border:1px solid var(--border-soft); background:var(--surface-inset); cursor:pointer; transition:all 0.15s; font-size:12.5px; color:var(--text-main); }
+    .vid-item:hover { border-color:var(--sky-400); }
+    .vid-item.active { background:var(--kn-blue-bg); border-color:var(--sky-600); color:var(--sky-600); font-weight:700; }
+    .vid-del { border:0; background:transparent; color:#e11d48; cursor:pointer; font-weight:800; padding:2px 6px; border-radius:6px; flex-shrink:0; }
+    .vid-del:hover { background:rgba(225,29,72,0.12); }
+    .v21-hidden { display:none !important; }
+    button, input, select, textarea {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+  </style>
+</head>
+<body>
+  <div id="sidebarBackdrop" class="sidebar-backdrop hidden"></div>
+
+  <div class="app-shell">
+    <!-- PRO LMS LEFT SIDEBAR -->
+    <aside class="lms-sidebar" aria-label="Menu điều hướng bài học">
+      <div class="sb-top">
+        <div class="sb-brand">
+          <div class="brand-badge">ÔT3</div>
+          <div class="sb-brand-txt">
+            <div class="sb-brand-title" id="sbBrandTitle">Toán 12 · KNTT</div>
+            <div class="sb-brand-sub" id="sbBrandSub">Chương III · Ôn tập (Tr. 85–86)</div>
+          </div>
+        </div>
+        <button id="btnCollapseSidebar" class="sb-collapse-btn" type="button" title="Thu gọn / Mở rộng menu">«</button>
+      </div>
+
+      <div class="sb-progress-card">
+        <div class="sb-prog-head">
+          <span id="lblProgress">Tiến độ tự học</span>
+          <span id="progPercent">0%</span>
+        </div>
+        <div class="sb-prog-track"><div id="progFill" class="sb-prog-fill" style="width: 0%;"></div></div>
+        <div class="sb-stats-row">
+          <div class="sb-stat-pill" title="Chuỗi trả lời đúng liên tiếp">🔥 <span id="statStreak">0</span></div>
+          <div class="sb-stat-pill" title="Điểm Đề ôn tập cao nhất">🏆 <span id="statBest">—/10</span></div>
+        </div>
+      </div>
+
+      <nav class="sb-scroll">
+        <div class="sb-group-title" id="grpLearn">HỌC &amp; KHÁM PHÁ</div>
+        <button class="sb-nav-btn active" data-view="video" type="button">
+          <span class="sb-nav-ico">🎬</span>
+          <span class="sb-nav-label" data-i18n="nav_video">Video bài giảng</span>
+          <span class="sb-nav-meta" id="meta-video"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="sgk" type="button">
+          <span class="sb-nav-ico">📘</span>
+          <span class="sb-nav-label" data-i18n="nav_sgk">Nội dung SGK</span>
+          <span class="sb-nav-meta" id="meta-sgk"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="theory" type="button">
+          <span class="sb-nav-ico">📖</span>
+          <span class="sb-nav-label" data-i18n="nav_theory">Tóm tắt &amp; Bẫy thi</span>
+          <span class="sb-nav-meta" id="meta-theory"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="sim" type="button">
+          <span class="sb-nav-ico">🎛️</span>
+          <span class="sb-nav-label" data-i18n="nav_sim">Mô phỏng &amp; Nhiệm vụ</span>
+          <span class="sb-nav-meta" id="meta-sim"><span class="sb-chip">0/3</span></span>
+        </button>
+
+        <div class="sb-group-title" id="grpSkill">RÈN KĨ NĂNG</div>
+        <button class="sb-nav-btn" data-view="examples" type="button">
+          <span class="sb-nav-ico">💡</span>
+          <span class="sb-nav-label" data-i18n="nav_examples">Ví dụ (Gợi ý từng bước)</span>
+          <span class="sb-nav-meta" id="meta-examples"></span>
+        </button>
+        <button class="sb-nav-btn" data-view="drill" type="button">
+          <span class="sb-nav-ico">⚡</span>
+          <span class="sb-nav-label" data-i18n="nav_drill">Luyện phản xạ nhanh</span>
+          <span class="sb-nav-meta" id="meta-drill"><span class="sb-chip">0/3</span></span>
+        </button>
+        <button class="sb-nav-btn" data-view="practice" type="button">
+          <span class="sb-nav-ico">✍️</span>
+          <span class="sb-nav-label" data-i18n="nav_practice">Bài tập rèn luyện</span>
+          <span class="sb-nav-meta" id="meta-practice"><span class="sb-chip">0/6</span></span>
+        </button>
+        <button class="sb-nav-btn" data-view="vocab" type="button">
+          <span class="sb-nav-ico">🔊</span>
+          <span class="sb-nav-label" data-i18n="nav_vocab">Từ vựng VI–EN</span>
+          <span class="sb-nav-meta" id="meta-vocab"></span>
+        </button>
+
+        <div class="sb-group-title" id="grpEval">ĐÁNH GIÁ</div>
+        <button class="sb-nav-btn" data-view="exam" type="button">
+          <span class="sb-nav-ico">📝</span>
+          <span class="sb-nav-label" data-i18n="nav_exam">Đề ôn tập 25 phút</span>
+          <span class="sb-nav-meta" id="meta-exam"></span>
+        </button>
+      </nav>
+
+      <div class="sb-footer">
+        <div class="sb-foot-full" style="display:flex; flex-direction:column; gap:7px;">
+          <div class="sb-util-row">
+            <div class="pill-group" role="group" aria-label="Giao diện sáng tối">
+              <button id="btnLight" class="active" type="button">☀️ Sáng</button>
+              <button id="btnDark" type="button">🌙 Tối</button>
+            </div>
+          </div>
+          <button id="btnExportPdf" class="btn btn-pdf btn-sm" style="width:100%;" type="button">📄 Xuất phiếu PDF (A4)</button>
+          <button id="btnAskResetProg" class="btn btn-dark btn-sm" style="width:100%;" type="button">↺ Đặt lại tiến độ học</button>
+        </div>
+        <div class="sb-foot-mini">
+          <button id="btnMiniTheme" class="sb-mini-btn" type="button" title="Đổi Sáng / Tối">🌓</button>
+          <button id="btnMiniPdf" class="sb-mini-btn" type="button" title="Xuất phiếu PDF A4">📄</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN WORKSPACE -->
+    <div class="workspace">
+      <header class="main-topbar">
+        <div class="topbar-left">
+          <button id="btnMobileMenu" class="mobile-menu-btn" type="button" aria-label="Mở menu bài học">☰</button>
+          <div class="breadcrumb">
+            <span id="bcPrefix">Toán 12 · Chương III · Ôn tập cuối chương</span>
+            <span>/</span>
+            <b id="bcCurrent">Video bài giảng</b>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="topbar-lang" role="group" aria-label="Chuyển ngôn ngữ Việt - Anh">
+            <button id="btnVI" class="active" type="button">🇻🇳 VI</button>
+            <button id="btnEN" type="button">🇬🇧 EN</button>
+          </div>
+          <button id="btnPrevSection" class="btn btn-dark btn-sm" type="button" disabled="">← Trước</button>
+          <button id="btnNextSection" class="btn btn-primary btn-sm" type="button">Tiếp theo →</button>
+        </div>
+      </header>
+
+      <main class="main-content">
+        <div id="mjNotice">⚠️ MathJax chưa tải được (cần kết nối Internet để hiển thị đẹp công thức LaTeX).</div>
+        <div id="ttsNotice">⚠️ Trình duyệt hiện không hỗ trợ đọc giọng nói (Web Speech API).</div>
+
+        <section class="glass-card lesson-hero">
+          <div>
+            <div class="badges">
+              <span class="badge">TOÁN 12 TẬP 1 · KNTT</span>
+              <span class="badge badge-alt">CHƯƠNG III · BÀI TẬP CUỐI CHƯƠNG · SGK TRANG 85–86</span>
+            </div>
+            <h1 class="lesson-h1" id="h1TitleEl">Bài tập cuối chương III</h1>
+            <p class="lesson-goal" id="heroGoalEl">Tổng hợp toàn diện các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm: Khoảng biến thiên $R$, Khoảng tứ phân vị $\Delta_Q$, Phương sai $s^2$ và Độ lệch chuẩn $s$ qua hệ thống bài tập 3.9–3.17.</p>
+          </div>
+        </section>
+
+        <!-- VIEW 1: VIDEO BÀI GIẢNG -->
+        <section id="view-video" class="view-stack">
+          <article class="glass-card video-card">
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; margin:0 0 4px;" id="videoTitleEl">🎬 Video tổng ôn &amp; chữa đề: Bài tập cuối chương III</h2>
+                <p style="font-size:13px; opacity:0.82; margin:0;" id="videoSubEl">Dán thủ công link YouTube, Shorts, Live, Google Drive hoặc MP4 và cấu hình Link Sheets (GV) ở Đề ôn tập, rồi xuất file index.html gắn cứng để đưa lên GitHub / Vercel.</p>
+              </div>
+              <div id="videoTeacherBar" style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+                <button id="btnExportHtmlWithVideo" class="vid-export-btn" type="button">💾 Tải file index.html (Gắn cứng Video &amp; Script)</button>
+              </div>
+            </div>
+
+            <div class="v21-video-grid">
+              <div id="videoStage" class="v21-video-stage"></div>
+
+              <div class="v21-chapter-panel">
+                <div style="font-size:12px; font-weight:800; text-transform:uppercase; color:var(--sky-600); margin-bottom:8px;" id="vidPanelHead">📺 Danh sách Video bài giảng (0)</div>
+                <div class="vid-add-form">
+                  <input id="inpVidTitle" class="vid-inp" type="text" placeholder="Tên video (vd: Phần 1 – Chữa 3.9 đến 3.13)">
+                  <input id="inpVidUrl" class="vid-inp" type="text" placeholder="Dán link YouTube, Shorts, Live, Google Drive hoặc MP4...">
+                  <button id="btnAddVideo" class="vid-add-btn" type="button">➕ Thêm video</button>
+                  <div id="videoErrMsg" style="font-size:11.5px; color:#e11d48; min-height:14px;"></div>
+                </div>
+                <div id="videoPlaylist" style="display:flex; flex-direction:column; gap:6px; max-height:240px; overflow-y:auto;"></div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 2: NỘI DUNG SGK TRANG 85-86 -->
+        <section id="view-sgk" class="view-stack hidden">
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-sec">A – TRẮC NGHIỆM (3.9 – 3.13) · TRANG 85</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Tuổi thọ của 20 con hổ tại vườn thú</h3>
+            </div>
+            <div class="sgk-box key-rule">
+              <div class="sgk-box-title">Bảng số liệu ghép nhóm (SGK Trang 85)</div>
+              <table class="formula-table">
+                <thead>
+                  <tr><th>Tuổi thọ (năm)</th><th>$[14; 15)$</th><th>$[15; 16)$</th><th>$[16; 17)$</th><th>$[17; 18)$</th><th>$[18; 19)$</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><b>Số con hổ ($m_i$)</b></td><td>$1$</td><td>$3$</td><td>$8$</td><td>$6$</td><td>$2$</td></tr>
+                  <tr><td><b>Tần số tích lũy ($cf$)</b></td><td>$1$</td><td>$4$</td><td>$12$</td><td>$18$</td><td>$20$</td></tr>
+                </tbody>
+              </table>
+              <p style="margin-top:10px;">
+                • <b>3.9.</b> Khoảng biến thiên: $R = 19 - 14 = 5$ (Đáp án <b>C</b>).<br>
+                • <b>3.10.</b> Nhóm chứa $Q_1$ ($\frac{n}{4}=5$): nhóm $[16; 17)$ vì $cf_1=4 &lt; 5 \le 12$ (Đáp án <b>C</b>).<br>
+                • <b>3.11.</b> Nhóm chứa $Q_3$ ($\frac{3n}{4}=15$): nhóm $[17; 18)$ vì $cf_2=12 &lt; 15 \le 18$ (Đáp án <b>C</b>).<br>
+                • <b>3.12.</b> Số đặc trưng <i>không</i> dùng thông tin nhóm đầu &amp; nhóm cuối: <b>Khoảng tứ phân vị</b> (Đáp án <b>B</b>).<br>
+                • <b>3.13.</b> Nếu thay mọi tần số bằng $4$, số đặc trưng <i>không thay đổi</i>: <b>Khoảng biến thiên</b> $R=5$ (Đáp án <b>A</b>).
+              </p>
+            </div>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-warm">B – TỰ LUẬN (3.14 &amp; 3.15) · TRANG 86</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Thời gian nghe nhạc của pin &amp; Tiền lãi đầu tư A, B</h3>
+            </div>
+            <div class="sgk-box prac-box">
+              <div class="sgk-box-title">Bài 3.14 (Trang 86) · Thời gian nghe nhạc liên tục của pin điện thoại ($n = 40$)</div>
+              <p>Nhóm $[5; 5{,}5): 2$, $[5{,}5; 6): 8$, $[6; 6{,}5): 15$, $[6{,}5; 7): 10$, $[7; 7{,}5): 5$. Tính $R, \Delta_Q$ và $s$.</p>
+              <button class="btn btn-soft btn-sm" style="margin-top:8px;" data-sgk-rev="rev-314" type="button">👁️ Xem lời giải Bài 3.14</button>
+              <div id="rev-314" class="sgk-reveal hidden">
+                • $R = 7{,}5 - 5 = 2{,}5$ giờ.<br>
+                • $\frac{n}{4} = 10 \Rightarrow Q_1 = 5{,}5 + \frac{10 - 2}{8}\cdot 0{,}5 = 6$; $\frac{3n}{4} = 30 \Rightarrow Q_3 = 6{,}5 + \frac{30 - 25}{10}\cdot 0{,}5 = 6{,}75 \Rightarrow \Delta_Q = 6{,}75 - 6 = 0{,}75$ giờ.<br>
+                • Giá trị đại diện: $5{,}25;\; 5{,}75;\; 6{,}25;\; 6{,}75;\; 7{,}25$. Trung bình $\bar{x} = 6{,}35$ giờ; phương sai $s^2 = 0{,}2775$; độ lệch chuẩn $s \approx 0{,}527$ giờ.
+              </div>
+            </div>
+            <div class="sgk-box prac-box">
+              <div class="sgk-box-title">Bài 3.15 (Trang 86) · Tiền lãi (triệu đồng) khi đầu tư vào lĩnh vực A và B ($n_A = n_B = 25$)</div>
+              <p>Các khoảng $[5;10), [10;15), [15;20), [20;25), [25;30)$. Lĩnh vực A: $2, 5, 8, 6, 4$. Lĩnh vực B: $8, 4, 2, 5, 6$.</p>
+              <button class="btn btn-soft btn-sm" style="margin-top:8px;" data-sgk-rev="rev-315" type="button">👁️ Xem lời giải Bài 3.15</button>
+              <div id="rev-315" class="sgk-reveal hidden">
+                <b>a)</b> $\bar{x}_A = \frac{2\cdot 7{,}5 + 5\cdot 12{,}5 + 8\cdot 17{,}5 + 6\cdot 22{,}5 + 4\cdot 27{,}5}{25} = 18{,}5$ triệu đồng; $\bar{x}_B = 16{,}9$ triệu đồng. Về trung bình, lĩnh vực <b>A</b> cho lãi cao hơn.<br>
+                <b>b)</b> $s_A^2 = 34 \Rightarrow s_A \approx 5{,}83$ triệu đồng; $s_B^2 = 64{,}64 \Rightarrow s_B \approx 8{,}04$ triệu đồng. Do $s_B &gt; s_A$, đầu tư vào lĩnh vực B có độ phân tán tiền lãi lớn hơn (<b>rủi ro cao hơn</b>, ít ổn định hơn lĩnh vực A).
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-sec">B – TỰ LUẬN (3.16 &amp; 3.17) · TRANG 86</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Nhảy cao THPT &amp; Thực hành đo hiệu điện thế (An và Bình)</h3>
+            </div>
+            <div class="sgk-box prac-box">
+              <div class="sgk-box-title">Bài 3.16 (Trang 86) · Thành tích nhảy cao ($n = 20$)</div>
+              <p>Mức xà (cm): $[170; 172): 3$, $[172; 174): 10$, $[174; 176): 6$, $[176; 178): 1$.</p>
+              <button class="btn btn-soft btn-sm" style="margin-top:8px;" data-sgk-rev="rev-316" type="button">👁️ Xem lời giải Bài 3.16</button>
+              <div id="rev-316" class="sgk-reveal hidden">
+                <b>a)</b> $R = 178 - 170 = 8\text{ cm}$; $Q_1 = 172 + \frac{5-3}{10}\cdot 2 = 172{,}4\text{ cm}$; $Q_3 = 174 + \frac{15-13}{6}\cdot 2 = \frac{524}{3} \approx 174{,}67\text{ cm} \Rightarrow \Delta_Q = \frac{34}{15} \approx 2{,}27\text{ cm}$.<br>
+                Trung bình $\bar{x} = 173{,}5\text{ cm}$; phương sai $s^2 = 2{,}35$; độ lệch chuẩn $s = \sqrt{2{,}35} \approx 1{,}53\text{ cm}$.<br>
+                <b>b)</b> Độ phân tán cho biết mức độ chênh lệch thành tích giữa các vận động viên: ở đây $s \approx 1{,}53\text{ cm}$ và $\Delta_Q \approx 2{,}27\text{ cm}$ khá nhỏ so với mức xà $\sim 173{,}5\text{ cm}$, chứng tỏ trình độ các VĐV khá đồng đều.
+              </div>
+            </div>
+            <div class="sgk-box prac-box">
+              <div class="sgk-box-title">Bài 3.17 (Trang 86) · Đo hiệu điện thế bằng hai vôn kế (An và Bình, mỗi bạn 10 lần)</div>
+              <p>Hiệu điện thế (V): $[3{,}85; 3{,}90)$, $[3{,}90; 3{,}95)$, $[3{,}95; 4{,}00)$, $[4{,}00; 4{,}05)$. An: $1, 6, 2, 1$; Bình: $1, 3, 4, 2$.</p>
+              <button class="btn btn-soft btn-sm" style="margin-top:8px;" data-sgk-rev="rev-317" type="button">👁️ Xem lời giải Bài 3.17</button>
+              <div id="rev-317" class="sgk-reveal hidden">
+                • An: $\bar{x}_{\text{An}} = 3{,}94\text{ V}$, $s_{\text{An}}^2 = 0{,}001525 \Rightarrow s_{\text{An}} \approx 0{,}0391\text{ V}$.<br>
+                • Bình: $\bar{x}_{\text{Bình}} = 3{,}96\text{ V}$, $s_{\text{Bình}}^2 = 0{,}002025 \Rightarrow s_{\text{Bình}} = 0{,}045\text{ V}$.<br>
+                • Kết luận: Vì $s_{\text{An}} &lt; s_{\text{Bình}}$ nên vôn kế của bạn <b>An</b> cho kết quả đo ổn định hơn.
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 3: TÓM TẮT & BẪY THI -->
+        <section id="view-theory" class="view-stack hidden">
+          <article class="glass-card theory-card">
+            <h3>Tổng hợp 4 số đặc trưng đo mức độ phân tán (Chương III)</h3>
+            <table class="formula-table">
+              <thead>
+                <tr>
+                  <th>Số đặc trưng</th>
+                  <th>Công thức</th>
+                  <th>Thông tin sử dụng</th>
+                  <th>Ưu / Nhược điểm khi thi</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><b>Khoảng biến thiên ($R$)</b></td>
+                  <td>$R = a_{k+1} - a_1$</td>
+                  <td>Chỉ dùng đầu mút nhóm đầu và nhóm cuối</td>
+                  <td>Tính nhanh nhất, không đổi khi đổi tần số (miễn nhóm đầu/cuối vẫn có số liệu), dễ bị nhiễu ngoại lệ</td>
+                </tr>
+                <tr>
+                  <td><b>Khoảng tứ phân vị ($\Delta_Q$)</b></td>
+                  <td>$\Delta_Q = Q_3 - Q_1$</td>
+                  <td>Nửa giữa của mẫu (50% dữ liệu ở giữa)</td>
+                  <td>Không bị ảnh hưởng bởi giá trị ngoại lệ hay nhóm đầu/cuối</td>
+                </tr>
+                <tr>
+                  <td><b>Phương sai ($s^2$)</b></td>
+                  <td>$s^2 = \frac{1}{n}\sum m_i x_i^2 - (\bar{x})^2$</td>
+                  <td>Tất cả mọi nhóm và tần số</td>
+                  <td>Đo độ phân tán chính xác theo bình phương đơn vị ($(\text{đơn vị})^2$)</td>
+                </tr>
+                <tr>
+                  <td><b>Độ lệch chuẩn ($s$)</b></td>
+                  <td>$s = \sqrt{s^2}$</td>
+                  <td>Tất cả mọi nhóm và tần số</td>
+                  <td>Cùng đơn vị với mẫu gốc; $s$ càng nhỏ $\Rightarrow$ càng ổn định, ít rủi ro</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-trap">⚠️ CẢNH BÁO BẪY THI THPT</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">3 bẫy kinh điển khi làm bài tập tổng hợp Chương III</h3>
+            </div>
+            <div class="sgk-box trap-box">
+              <div class="sgk-box-title">Bẫy 1 · Nhầm nhóm chứa $Q_1, Q_3$ khi tần số tích lũy đúng bằng $\frac{n}{4}$ hoặc $\frac{3n}{4}$</div>
+              <p>Ở Bài 3.14 ($n=40$), $\frac{n}{4}=10$ và nhóm $[5{,}5; 6)$ có tần số tích lũy đúng bằng $2+8=10$. Nếu dùng nhóm $[5{,}5; 6)$ cho ra $Q_1 = 5{,}5 + \frac{10-2}{8}\cdot 0{,}5 = 6$; dùng nhóm kế tiếp $[6; 6{,}5)$ cũng cho $6 + \frac{10-10}{15}\cdot 0{,}5 = 6$. Luôn kiểm tra công thức chuẩn $cf_{p-1} &lt; \frac{kn}{4} \le cf_p$.</p>
+            </div>
+            <div class="sgk-box trap-box">
+              <div class="sgk-box-title">Bẫy 2 · Quên đơn vị của Phương sai $s^2$ vs Độ lệch chuẩn $s$</div>
+              <p>Phương sai có đơn vị là bình phương đơn vị mẫu gốc (VD: $\text{giờ}^2$, $\text{cm}^2$, $\text{V}^2$), còn độ lệch chuẩn $s = \sqrt{s^2}$ mới có cùng đơn vị với mẫu gốc! Đề hỏi $s$ nhưng bấm ra $s^2$ chưa khai căn là sai ngay.</p>
+            </div>
+            <div class="sgk-box trap-box">
+              <div class="sgk-box-title">Bẫy 3 · Tưởng $R$ thay đổi khi thay đổi tần số các nhóm giữa</div>
+              <p>Như Bài 3.13: nếu thay mọi tần số bằng $4$ (miễn các nhóm đầu và cuối vẫn có tần số $&gt; 0$), khoảng biến thiên $R = a_{k+1} - a_1$ <b>hoàn toàn không đổi</b>, trong khi $\Delta_Q, s^2, s$ đều thay đổi!</p>
+            </div>
+          </article>
+
+          <article class="glass-card sgk-card">
+            <div class="sgk-step-head">
+              <span class="sgk-pill pill-warm">🕵️ THỬ THÁCH BẮT LỖI SAI</span>
+              <h3 style="font-size:16px; color:var(--heading-ink);">Tìm bước làm SAI khi giải Bài 3.15 (Tiền lãi Lĩnh vực B)</h3>
+            </div>
+            <p style="font-size:14px; color:var(--text-sub);">Mẫu số liệu Lĩnh vực B: $[5;10):8,\; [10;15):4,\; [15;20):2,\; [20;25):5,\; [25;30):6$ ($n=25$). Hãy bấm vào <b>bước có lỗi sai</b>:</p>
+            <div id="bugChallenge">
+              <button class="bug-step-btn" data-bug="0" type="button"><b>Bước 1:</b> Các giá trị đại diện lần lượt là $7{,}5;\; 12{,}5;\; 17{,}5;\; 22{,}5;\; 27{,}5$.</button>
+              <button class="bug-step-btn" data-bug="1" type="button"><b>Bước 2:</b> Trung bình $\bar{x}_B = \frac{8\cdot 7{,}5 + 4\cdot 12{,}5 + 2\cdot 17{,}5 + 5\cdot 22{,}5 + 6\cdot 27{,}5}{25} = 16{,}9$ triệu đồng.</button>
+              <button class="bug-step-btn" data-bug="2" type="button"><b>Bước 3:</b> Phương sai $s_B^2 = \frac{1}{25}\sum m_i(x_i - 16{,}9)^2 = 64{,}64$.</button>
+              <button class="bug-step-btn" data-bug="3" type="button"><b>Bước 4:</b> Kết luận độ lệch chuẩn của Lĩnh vực B là $s_B = 64{,}64$ triệu đồng.</button>
+            </div>
+            <div id="bugFeedback" class="sgk-reveal hidden"></div>
+          </article>
+        </section>
+
+        <!-- VIEW 4: MÔ PHỎNG CANVAS + 3 NHIỆM VỤ -->
+        <section id="view-sim" class="view-stack hidden">
+          <article class="glass-card sim-card">
+            <div class="sim-head">
+              <div>
+                <h3 style="font-size:16px; font-weight:800; color:var(--sky-300);">Phòng thí nghiệm Phân tán Chương III: $R$, $[Q_1; Q_3]$ &amp; Dải $\bar{x} \pm s$</h3>
+                <p style="font-size:13px; color:var(--text-muted);">Chọn bộ dữ liệu SGK (3.9–3.17) và kéo thanh trượt điều chỉnh tần số giữa để quan sát sự thay đổi của $R$, $\Delta_Q$ và $s$.</p>
+              </div>
+              <div class="preset-row">
+                <button class="btn btn-primary btn-sm preset-btn" data-gpreset="tiger" type="button">🐯 3.9–3.13 Hổ</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="battery" type="button">🔋 3.14 Pin</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="invA" type="button">💼 3.15 Lĩnh vực A</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="invB" type="button">📈 3.15 Lĩnh vực B</button>
+                <button class="btn btn-soft btn-sm preset-btn" data-gpreset="volt" type="button">⚡ 3.17 An vs Bình</button>
+              </div>
+            </div>
+
+            <div class="sim-grid">
+              <div class="stage-wrap">
+                <canvas id="chap3Canvas" aria-label="Biểu đồ cột tần số và dải phân tán Chương III"></canvas>
+              </div>
+              <div class="sim-panel">
+                <div class="ctrl-box">
+                  <div class="ctrl-label"><span id="lblSlider">Hệ số tập trung vào nhóm giữa</span><b id="valSlider">0</b></div>
+                  <input id="slSpread" type="range" min="-4" max="6" step="1" value="0">
+                </div>
+
+                <div class="readout-grid">
+                  <div class="readout-item"><small>Khoảng biến thiên ($R$)</small><b id="roR">5</b></div>
+                  <div class="readout-item"><small>Khoảng tứ phân vị ($\Delta_Q$)</small><b id="roIQR">1,38</b></div>
+                  <div class="readout-item"><small>Trung bình ($\bar{x}$)</small><b id="roMean">16,75</b></div>
+                  <div class="readout-item"><small>Độ lệch chuẩn ($s$)</small><b id="roSD">0,99</b></div>
+                </div>
+                <div id="simNote" class="sim-note"></div>
+              </div>
+            </div>
+
+            <div class="missions-box">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+                <b style="font-size:13.5px; color:var(--gold-600);">🎯 3 Nhiệm vụ khám phá trực quan (Tự động chấm)</b>
+                <span id="missionSummary" class="badge">Hoàn thành: 0/3</span>
+              </div>
+              <div class="mission-grid">
+                <div id="mis-m1" class="mission-item">
+                  <div class="mission-status" id="mis-st-m1">○ Nhiệm vụ 1</div>
+                  Chọn <b>🐯 3.9–3.13 Hổ</b> và kéo thanh trượt về mức <b>0</b> (dữ liệu gốc) hoặc mức bất kỳ để thấy $R = 5$ luôn không đổi.
+                </div>
+                <div id="mis-m2" class="mission-item">
+                  <div class="mission-status" id="mis-st-m2">○ Nhiệm vụ 2</div>
+                  Chọn <b>📈 3.15 Lĩnh vực B</b> ở mức <b>0</b> để kiểm chứng độ lệch chuẩn $s_B \approx 8{,}04 &gt; s_A \approx 5{,}83$.
+                </div>
+                <div id="mis-m3" class="mission-item">
+                  <div class="mission-status" id="mis-st-m3">○ Nhiệm vụ 3</div>
+                  Chọn <b>⚡ 3.17 An vs Bình</b> và kéo thanh trượt sang <b>+1</b> (chuyển sang mẫu của Bình) để so sánh $s_{\text{Bình}} = 0{,}045 &gt; s_{\text{An}} \approx 0{,}0391$.
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 5: VÍ DỤ GỢI Ý TỪNG BƯỚC -->
+        <section id="view-examples" class="view-stack hidden">
+          <div id="examplesContainer" class="view-stack">
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 1 (SGK Bài 3.14 · Trang 86) · Tính $R$, $\Delta_Q$ và $s$ cho thời gian pin</div>
+          <div class="ex-prob">Mẫu số liệu thời gian nghe nhạc (giờ) của $40$ điện thoại: $[5;5{,}5):2$, $[5{,}5;6):8$, $[6;6{,}5):15$, $[6{,}5;7):10$, $[7;7{,}5):5$.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-0" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-0" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-0" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-0" class="hint-box hidden"><b>Gợi ý 1:</b> Tính $R = a_6 - a_1 = 7{,}5 - 5$. Tìm tần số tích lũy: $2, 10, 25, 35, 40$.</div>
+          <div id="h2-0" class="hint-box hidden"><b>Gợi ý 2:</b> $Q_1$ ứng với vị trí $\frac{40}{4}=10$ ($Q_1 = 6$); $Q_3$ ứng với vị trí $\frac{3\cdot 40}{4}=30$ thuộc nhóm $[6{,}5; 7)$.</div>
+          <div id="sol-0" class="ex-sol hidden">• $R = 2{,}5$ giờ.<br>• $Q_1 = 6$, $Q_3 = 6{,}5 + \frac{30-25}{10}\cdot 0{,}5 = 6{,}75 \Rightarrow \Delta_Q = 0{,}75$ giờ.<br>• $\bar{x} = 6{,}35$ giờ, $s^2 = 0{,}2775 \Rightarrow s \approx 0{,}527$ giờ.</div>
+        </article>
+      
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 2 (SGK Bài 3.15 · Trang 86) · So sánh tiền lãi và độ rủi ro Lĩnh vực A &amp; B</div>
+          <div class="ex-prob">Tiền lãi (triệu đồng) trên 5 khoảng $[5;10), [10;15), [15;20), [20;25), [25;30)$. A: $2,5,8,6,4$; B: $8,4,2,5,6$.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-1" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-1" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-1" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-1" class="hint-box hidden"><b>Gợi ý 1:</b> Tính giá trị đại diện $7{,}5;; 12{,}5;; 17{,}5;; 22{,}5;; 27{,}5$ rồi tính $\bar{x}_A$ và $\bar{x}_B$ với $n=25$.</div>
+          <div id="h2-1" class="hint-box hidden"><b>Gợi ý 2:</b> Tính phương sai $s_A^2, s_B^2$ và khai căn tìm $s_A, s_B$ để so sánh mức độ rủi ro.</div>
+          <div id="sol-1" class="ex-sol hidden">• $\bar{x}_A = 18{,}5$ triệu đồng $&gt; \bar{x}_B = 16{,}9$ triệu đồng $\Rightarrow$ Lĩnh vực A cho lãi trung bình cao hơn.<br>• $s_A = \sqrt{34} \approx 5{,}83 &lt; s_B = \sqrt{64{,}64} \approx 8{,}04$ $\Rightarrow$ Lĩnh vực B có độ phân tán tiền lãi cao hơn (rủi ro hơn).</div>
+        </article>
+      
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 3 (SGK Bài 3.16 · Trang 86) · Các số đặc trưng phân tán thành tích nhảy cao</div>
+          <div class="ex-prob">Mức xà (cm) của $20$ VĐV: $[170;172):3$, $[172;174):10$, $[174;176):6$, $[176;178):1$.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-2" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-2" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-2" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-2" class="hint-box hidden"><b>Gợi ý 1:</b> Tần số tích lũy: $3, 13, 19, 20$. Xác định $Q_1$ tại vị trí $5$ và $Q_3$ tại vị trí $15$.</div>
+          <div id="h2-2" class="hint-box hidden"><b>Gợi ý 2:</b> Tính $\bar{x} = \frac{3\cdot 171 + 10\cdot 173 + 6\cdot 175 + 1\cdot 177}{20} = 173{,}5$ cm rồi tính $s^2, s$.</div>
+          <div id="sol-2" class="ex-sol hidden">• $R = 8\text{ cm}$; $Q_1 = 172{,}4\text{ cm}$; $Q_3 = \frac{524}{3} \approx 174{,}67\text{ cm} \Rightarrow \Delta_Q \approx 2{,}27\text{ cm}$.<br>• $s^2 = 2{,}35 \Rightarrow s \approx 1{,}53\text{ cm}$. Thành tích của các VĐV khá đồng đều.</div>
+        </article>
+      
+        <article class="glass-card ex-card">
+          <div class="ex-title">Ví dụ 4 (SGK Bài 3.17 · Trang 86) · Đánh giá độ ổn định của hai vôn kế (An &amp; Bình)</div>
+          <div class="ex-prob">Đo hiệu điện thế (V) 10 lần trên $[3{,}85;3{,}90), [3{,}90;3{,}95), [3{,}95;4{,}00), [4{,}00;4{,}05)$. An: $1,6,2,1$; Bình: $1,3,4,2$.</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-3" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-3" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-3" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-3" class="hint-box hidden"><b>Gợi ý 1:</b> Giá trị đại diện: $3{,}875;; 3{,}925;; 3{,}975;; 4{,}025$. Tính $\bar{x}_{\text{An}}$ và $\bar{x}_{\text{Bình}}$.</div>
+          <div id="h2-3" class="hint-box hidden"><b>Gợi ý 2:</b> Tính $s_{\text{An}}$ và $s_{\text{Bình}}$; vôn kế nào có $s$ nhỏ hơn thì đo ổn định hơn.</div>
+          <div id="sol-3" class="ex-sol hidden">• $\bar{x}_{\text{An}} = 3{,}94\text{ V},\; s_{\text{An}} = \sqrt{0{,}001525} \approx 0{,}0391\text{ V}$.<br>• $\bar{x}_{\text{Bình}} = 3{,}96\text{ V},\; s_{\text{Bình}} = \sqrt{0{,}002025} = 0{,}045\text{ V}$.<br>• Vì $s_{\text{An}} &lt; s_{\text{Bình}}$ nên vôn kế của bạn An cho kết quả đo ổn định hơn.</div>
+        </article>
+      </div>
+        </section>
+
+        <!-- VIEW 6: LUYỆN PHẢN XẠ NHANH -->
+        <section id="view-drill" class="view-stack hidden">
+          <article class="glass-card drill-card">
+            <div class="drill-top">
+              <div>
+                <h2 style="font-size:17px; font-weight:800; color:var(--heading-ink);">⚡ Luyện phản xạ nhanh (Sinh đề tự động không giới hạn)</h2>
+                <p style="font-size:13px; color:var(--text-muted);">Rèn tốc độ tính $R$, tìm nhóm chứa $Q_1/Q_3$, tính $s^2, s$ và so sánh mức độ ổn định.</p>
+              </div>
+              <div class="drill-stats">
+                <span class="drill-stat" id="drillScorePill">Đúng: 0 / 0</span>
+                <span class="drill-stat" id="drillStreakPill">🔥 Chuỗi: 0</span>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
+              <button class="btn btn-primary btn-sm drill-cat" data-dcat="all" type="button">Tất cả dạng</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="range_iqr" type="button">Khoảng biến thiên &amp; Tứ phân vị</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="var_sd" type="button">Phương sai &amp; Độ lệch chuẩn</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="compare_risk" type="button">So sánh ổn định / rủi ro</button>
+              <button class="btn btn-soft btn-sm drill-cat" data-dcat="concept_trap" type="button">Lý thuyết &amp; Bẫy thi</button>
+            </div>
+
+            <div id="drillStage" class="sgk-box" style="background:var(--surface-inset);">
+        <div class="q-prompt">Một mẫu số liệu ghép nhóm gồm $5$ nhóm có độ dài đều bằng $2$, bắt đầu từ nhóm $[18; 20)$. Khoảng biến thiên $R$ bằng:</div>
+        <div class="opt-grid">
+          <button class="opt-btn" data-dopt="0" type="button"><b>A.</b> 12</button><button class="opt-btn" data-dopt="1" type="button"><b>B.</b> 2</button><button class="opt-btn" data-dopt="2" type="button"><b>C.</b> 10</button><button class="opt-btn" data-dopt="3" type="button"><b>D.</b> 8</button>
+        </div>
+        <div id="drillExp" class="ex-sol hidden"></div>
+      </div>
+
+            <div style="display:flex; justify-content:flex-end;">
+              <button id="btnNextDrill" class="btn btn-grad" type="button">⚡ Sinh câu mới →</button>
+            </div>
+          </article>
+        </section>
+
+        <!-- VIEW 7: BÀI TẬP RÈN LUYỆN -->
+        <section id="view-practice" class="view-stack hidden">
+          <div id="pracContainer" class="view-stack">
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 1 (SGK 3.9 · Tr. 85). Tuổi thọ $20$ con hổ: $[14;15):1, [15;16):3, [16;17):8, [17;18):6, [18;19):2$. Khoảng biến thiên của mẫu số liệu là:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p1" data-po="0" type="button"><b>A.</b> $3$</button><button class="opt-btn" data-pq="p1" data-po="1" type="button"><b>B.</b> $4$</button><button class="opt-btn" data-pq="p1" data-po="2" type="button"><b>C.</b> $5$</button><button class="opt-btn" data-pq="p1" data-po="3" type="button"><b>D.</b> $6$</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> $R = 19 - 14 = 5$.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 2 (SGK 3.10 · Tr. 85). Với bảng tuổi thọ $20$ con hổ trên, nhóm chứa tứ phân vị thứ nhất $Q_1$ là:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p2" data-po="0" type="button"><b>A.</b> $[14; 15)$</button><button class="opt-btn" data-pq="p2" data-po="1" type="button"><b>B.</b> $[15; 16)$</button><button class="opt-btn" data-pq="p2" data-po="2" type="button"><b>C.</b> $[16; 17)$</button><button class="opt-btn" data-pq="p2" data-po="3" type="button"><b>D.</b> $[17; 18)$</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> $\frac{n}{4} = 5$. Tần số tích lũy lần lượt $1, 4, 12, 18, 20$, suy ra vị trí $5$ thuộc nhóm $[16; 17)$.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 3 (SGK 3.11 · Tr. 85). Với bảng tuổi thọ $20$ con hổ trên, nhóm chứa tứ phân vị thứ ba $Q_3$ là:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p3" data-po="0" type="button"><b>A.</b> $[15; 16)$</button><button class="opt-btn" data-pq="p3" data-po="1" type="button"><b>B.</b> $[16; 17)$</button><button class="opt-btn" data-pq="p3" data-po="2" type="button"><b>C.</b> $[17; 18)$</button><button class="opt-btn" data-pq="p3" data-po="3" type="button"><b>D.</b> $[18; 19)$</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> $\frac{3n}{4} = 15$. Vì $12 &lt; 15 \le 18$ nên $Q_3$ thuộc nhóm $[17; 18)$.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 4 (SGK 3.12 · Tr. 85). Số đặc trưng nào KHÔNG sử dụng thông tin của nhóm số liệu đầu tiên và nhóm số liệu cuối cùng?</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p4" data-po="0" type="button"><b>A.</b> Khoảng biến thiên</button><button class="opt-btn" data-pq="p4" data-po="1" type="button"><b>B.</b> Khoảng tứ phân vị</button><button class="opt-btn" data-pq="p4" data-po="2" type="button"><b>C.</b> Phương sai</button><button class="opt-btn" data-pq="p4" data-po="3" type="button"><b>D.</b> Độ lệch chuẩn</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> Khoảng tứ phân vị $\Delta_Q = Q_3 - Q_1$ chỉ dựa vào nửa giữa của mẫu số liệu.</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 5 (SGK 3.13 · Tr. 85). Nếu thay tất cả các tần số trong mẫu số liệu $20$ con hổ bằng $4$ thì số đặc trưng nào KHÔNG thay đổi?</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p5" data-po="0" type="button"><b>A.</b> Khoảng biến thiên</button><button class="opt-btn" data-pq="p5" data-po="1" type="button"><b>B.</b> Khoảng tứ phân vị</button><button class="opt-btn" data-pq="p5" data-po="2" type="button"><b>C.</b> Phương sai</button><button class="opt-btn" data-pq="p5" data-po="3" type="button"><b>D.</b> Độ lệch chuẩn</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> Khoảng biến thiên $R = 19 - 14 = 5$ không phụ thuộc tần số (miễn nhóm đầu và cuối vẫn có tần số dương).</div>
+          </article>
+        
+          <article class="glass-card q-card">
+            <div class="q-prompt">Câu 6 (SGK 3.14 · Tr. 86). Thời gian nghe nhạc của pin ($n=40$): $[5;5{,}5):2, [5{,}5;6):8, [6;6{,}5):15, [6{,}5;7):10, [7;7{,}5):5$. Khoảng tứ phân vị $\Delta_Q$ bằng:</div>
+            <div class="opt-grid">
+              <button class="opt-btn" data-pq="p6" data-po="0" type="button"><b>A.</b> $0{,}5$ giờ</button><button class="opt-btn" data-pq="p6" data-po="1" type="button"><b>B.</b> $0{,}75$ giờ</button><button class="opt-btn" data-pq="p6" data-po="2" type="button"><b>C.</b> $1{,}0$ giờ</button><button class="opt-btn" data-pq="p6" data-po="3" type="button"><b>D.</b> $2{,}5$ giờ</button>
+            </div>
+            <div class="ex-sol hidden"><b>Lời giải:</b> $Q_1 = 6$ và $Q_3 = 6{,}75 \Rightarrow \Delta_Q = 6{,}75 - 6 = 0{,}75$ giờ.</div>
+          </article>
+        </div>
+        </section>
+
+        <!-- VIEW 8: TỪ VỰNG VI–EN (CHỈ CÓ NÚT ĐỌC TIẾNG ANH 🔊 EN) -->
+        <section id="view-vocab" class="view-stack hidden">
+          <div id="vocabGrid" class="vocab-grid">
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Grouped Data</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="0" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/ɡruːpt ˈdeɪ.tə/</div>
+          <div class="vocab-vi">Mẫu số liệu ghép nhóm</div>
+          <div class="vocab-def">Dữ liệu được phân chia thành các khoảng nửa mở [aᵢ; aᵢ₊₁) kèm tần số tương ứng.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Range</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="1" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/reɪndʒ/</div>
+          <div class="vocab-vi">Khoảng biến thiên (R)</div>
+          <div class="vocab-def">Hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Interquartile Range (IQR)</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="2" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/ˌɪn.təˈkwɔː.taɪl reɪndʒ/</div>
+          <div class="vocab-vi">Khoảng tứ phân vị (ΔQ)</div>
+          <div class="vocab-def">Hiệu Q₃ − Q₁ đo độ phân tán của 50% số liệu nằm ở giữa mẫu.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">First Quartile (Q₁)</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="3" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/fɜːst ˈkwɔː.taɪl/</div>
+          <div class="vocab-vi">Tứ phân vị thứ nhất (Q₁)</div>
+          <div class="vocab-def">Giá trị chia 25% số liệu nhỏ nhất bên dưới và 75% bên trên.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Third Quartile (Q₃)</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="4" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/θɜːd ˈkwɔː.taɪl/</div>
+          <div class="vocab-vi">Tứ phân vị thứ ba (Q₃)</div>
+          <div class="vocab-def">Giá trị chia 75% số liệu bên dưới và 25% số liệu lớn nhất bên trên.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Cumulative Frequency</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="5" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/ˈkjuː.mjə.lə.tɪv ˈfriː.kwən.si/</div>
+          <div class="vocab-vi">Tần số tích lũy</div>
+          <div class="vocab-def">Tổng các tần số từ nhóm đầu tiên cho đến nhóm đang xét.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Sample Variance</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="6" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/ˈsɑːm.pəl ˈveə.ri.əns/</div>
+          <div class="vocab-vi">Phương sai mẫu (s²)</div>
+          <div class="vocab-def">Trung bình cộng các bình phương độ lệch giữa giá trị đại diện và số trung bình.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Standard Deviation</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="7" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/ˈstæn.dəd ˌdiː.viˈeɪ.ʃən/</div>
+          <div class="vocab-vi">Độ lệch chuẩn (s)</div>
+          <div class="vocab-def">Căn bậc hai số học của phương sai, có cùng đơn vị với mẫu số liệu gốc.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Class Midpoint</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="8" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/klɑːs ˈmɪd.pɔɪnt/</div>
+          <div class="vocab-vi">Giá trị đại diện của nhóm</div>
+          <div class="vocab-def">Trung bình cộng hai đầu mút (aᵢ + aᵢ₊₁)/2 dùng để xấp xỉ các giá trị trong nhóm.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Outlier</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="9" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/ˈaʊt.laɪ.ər/</div>
+          <div class="vocab-vi">Giá trị ngoại lệ</div>
+          <div class="vocab-def">Giá trị bất thường quá lớn hoặc quá nhỏ làm sai lệch khoảng biến thiên R.</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Stability / Consistency</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="10" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/stəˈbɪl.ə.ti/</div>
+          <div class="vocab-vi">Độ ổn định</div>
+          <div class="vocab-def">Mức độ tập trung đồng đều quanh trung bình (độ lệch chuẩn càng nhỏ càng ổn định).</div>
+        </article>
+      
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">Dispersion / Spread</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="11" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">/dɪˈspɜː.ʃən/</div>
+          <div class="vocab-vi">Mức độ phân tán</div>
+          <div class="vocab-def">Mức độ trải rộng hay biến động của các số liệu quanh giá trị trung tâm.</div>
+        </article>
+      </div>
+        </section>
+
+        <!-- VIEW 9: ĐỀ ÔN TẬP 25 PHÚT -->
+        <section id="view-exam" class="view-stack hidden">
+          <article class="glass-card" style="padding:18px 20px;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+              <div>
+                <h2 style="font-size:18px; font-weight:800; color:var(--heading-ink);">📝 Đề Ôn Tập Cuối Chương III (3 phần GDPT 2018 · 10 điểm)</h2>
+                <p style="font-size:13px; color:var(--text-muted);">Phần I: 6 câu TN (3,0đ) · Phần II: 2 câu Đúng/Sai (4,0đ) · Phần III: 4 câu Trả lời ngắn (3,0đ).</p>
+              </div>
+              <div class="pill-group" style="flex:0 0 auto; min-width:220px;" role="group" aria-label="Chế độ làm đề">
+                <button id="btnExamReal" class="active" type="button">⏱️ Thi thật</button>
+                <button id="btnExamPractice" type="button">🎯 Chấm từng câu</button>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-top:14px; padding-top:12px; border-top:1px solid var(--border-soft);">
+              <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap;">
+                <div id="timerDisplay" class="timer-display">25:00</div>
+                <button id="btnStartTimer" class="btn btn-soft btn-sm" type="button">▶ Bắt đầu</button>
+                <button id="btnResetExam" class="btn btn-dark btn-sm" type="button">↺ Làm lại</button>
+              </div>
+              <button id="btnSubmitExam" class="btn btn-grad" type="button">✅ Nộp bài &amp; Chấm điểm</button>
+            </div>
+
+            <div id="studentSubmitBar" style="margin-top:12px; padding:12px 14px; border-radius:12px; background:var(--bg-800); border:1px solid var(--border-soft); display:flex; flex-wrap:wrap; align-items:center; gap:10px; justify-content:space-between;">
+              <div style="display:flex; flex-wrap:wrap; align-items:center; gap:8px; flex:1 1 320px;">
+                <span style="font-size:12.5px; font-weight:700; color:var(--sky-600);">🧑‍🎓 Thông tin nộp bài:</span>
+                <input id="stuNameInput" type="text" placeholder="Họ và tên học sinh..." style="flex:1 1 160px; min-width:140px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-850); color:var(--text-main); font-size:13px;">
+                <input id="stuClassInput" type="text" placeholder="Lớp (VD: 12A1)" style="width:115px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-850); color:var(--text-main); font-size:13px;">
+              </div>
+              <div style="display:flex; align-items:center; gap:8px;">
+                <span id="webhookBadge" style="font-size:11.5px; font-weight:700; padding:4px 9px; border-radius:999px; background:var(--orange-bg); color:var(--orange-600); border:1px solid var(--orange-bd);">Chưa gắn link Sheets</span>
+                <button id="btnToggleWebhookCfg" type="button" class="btn btn-soft btn-sm" style="font-size:12px; padding:5px 10px;">⚙️ Link Sheets (GV)</button>
+              </div>
+              <div id="webhookCfgPanel" class="hidden" style="width:100%; margin-top:4px; padding-top:10px; border-top:1px dashed var(--border-soft); display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+                <input id="webhookUrlInput" type="url" placeholder="Dán link Google Apps Script Web App (https://script.google.com/macros/s/.../exec)" style="flex:1 1 280px; padding:7px 10px; border-radius:8px; border:1px solid var(--border-soft); background:var(--bg-850); color:var(--text-main); font-size:12.5px;">
+                <button id="btnSaveWebhookUrl" type="button" class="btn btn-primary btn-sm">💾 Lưu link</button>
+                <button id="btnTestWebhook" type="button" class="btn btn-soft btn-sm">🧪 Gửi thử 1 dòng</button>
+              </div>
+            </div>
+            <div id="webhookStatusMsg" class="hidden" style="margin-top:8px; padding:9px 12px; border-radius:10px; font-size:12.5px; font-weight:600;"></div>
+          </article>
+
+          <div id="scoreBanner" class="score-banner hidden"></div>
+          <div id="examContainer" class="view-stack"><h3 style="font-size:15px; font-weight:800; color:var(--sky-300);">PHẦN I. Trắc nghiệm nhiều lựa chọn (6 câu · 3,0 điểm)</h3><article class="glass-card q-card">
+          <div class="q-prompt">Câu 1 (SGK 3.9). Tuổi thọ $20$ con hổ: $[14;15):1, [15;16):3, [16;17):8, [17;18):6, [18;19):2$. Khoảng biến thiên là:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="0" data-eo="0" type="button"><b>A.</b> $3$</button><button class="opt-btn" data-emc="0" data-eo="1" type="button"><b>B.</b> $4$</button><button class="opt-btn" data-emc="0" data-eo="2" type="button"><b>C.</b> $5$</button><button class="opt-btn" data-emc="0" data-eo="3" type="button"><b>D.</b> $6$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $R = 19 - 14 = 5$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 2 (SGK 3.10). Nhóm chứa tứ phân vị thứ nhất $Q_1$ của mẫu số liệu $20$ con hổ là:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="1" data-eo="0" type="button"><b>A.</b> $[14; 15)$</button><button class="opt-btn" data-emc="1" data-eo="1" type="button"><b>B.</b> $[15; 16)$</button><button class="opt-btn" data-emc="1" data-eo="2" type="button"><b>C.</b> $[16; 17)$</button><button class="opt-btn" data-emc="1" data-eo="3" type="button"><b>D.</b> $[17; 18)$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $\frac{n}{4}=5$ rơi vào nhóm $[16; 17)$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 3 (SGK 3.11). Nhóm chứa tứ phân vị thứ ba $Q_3$ của mẫu số liệu $20$ con hổ là:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="2" data-eo="0" type="button"><b>A.</b> $[15; 16)$</button><button class="opt-btn" data-emc="2" data-eo="1" type="button"><b>B.</b> $[16; 17)$</button><button class="opt-btn" data-emc="2" data-eo="2" type="button"><b>C.</b> $[17; 18)$</button><button class="opt-btn" data-emc="2" data-eo="3" type="button"><b>D.</b> $[18; 19)$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $\frac{3n}{4}=15$ rơi vào nhóm $[17; 18)$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 4 (SGK 3.12). Số đặc trưng nào KHÔNG sử dụng thông tin của nhóm đầu tiên và nhóm cuối cùng?</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="3" data-eo="0" type="button"><b>A.</b> Khoảng biến thiên</button><button class="opt-btn" data-emc="3" data-eo="1" type="button"><b>B.</b> Khoảng tứ phân vị</button><button class="opt-btn" data-emc="3" data-eo="2" type="button"><b>C.</b> Phương sai</button><button class="opt-btn" data-emc="3" data-eo="3" type="button"><b>D.</b> Độ lệch chuẩn</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> Khoảng tứ phân vị $\Delta_Q = Q_3 - Q_1$ chỉ dùng nửa giữa dữ liệu.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 5 (SGK 3.13). Nếu thay tất cả các tần số của bảng tuổi thọ hổ bằng $4$ thì số đặc trưng nào KHÔNG đổi?</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="4" data-eo="0" type="button"><b>A.</b> Khoảng biến thiên</button><button class="opt-btn" data-emc="4" data-eo="1" type="button"><b>B.</b> Khoảng tứ phân vị</button><button class="opt-btn" data-emc="4" data-eo="2" type="button"><b>C.</b> Phương sai</button><button class="opt-btn" data-emc="4" data-eo="3" type="button"><b>D.</b> Độ lệch chuẩn</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> Khoảng biến thiên $R = 19 - 14 = 5$ không đổi.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 6. Một mẫu số liệu ghép nhóm có phương sai $s^2 = 2{,}35\text{ cm}^2$. Độ lệch chuẩn $s$ (làm tròn đến hàng phần trăm) là:</div>
+          <div class="opt-grid">
+            <button class="opt-btn" data-emc="5" data-eo="0" type="button"><b>A.</b> $1{,}53\text{ cm}$</button><button class="opt-btn" data-emc="5" data-eo="1" type="button"><b>B.</b> $2{,}35\text{ cm}$</button><button class="opt-btn" data-emc="5" data-eo="2" type="button"><b>C.</b> $1{,}18\text{ cm}$</button><button class="opt-btn" data-emc="5" data-eo="3" type="button"><b>D.</b> $5{,}52\text{ cm}$</button>
+          </div>
+          <div class="ex-sol hidden"><b>Giải thích:</b> $s = \sqrt{2{,}35} \approx 1{,}53\text{ cm}$.</div>
+        </article><h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN II. Trắc nghiệm Đúng / Sai (2 câu · 4,0 điểm)</h3><article class="glass-card q-card"><div class="q-prompt">Câu 7 (SGK 3.14 · Trang 86). Thời gian nghe nhạc của pin ($n = 40$): $[5;5{,}5):2, [5{,}5;6):8, [6;6{,}5):15, [6{,}5;7):10, [7;7{,}5):5$. Xét tính Đúng/Sai:</div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">a) Khoảng biến thiên của mẫu số liệu là $2{,}5$ giờ.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_0" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_0" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">b) Tứ phân vị thứ nhất $Q_1 = 6$ giờ.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_1" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_1" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">c) Khoảng tứ phân vị $\Delta_Q = 1{,}25$ giờ.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_2" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_2" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">d) Thời gian nghe nhạc trung bình $\bar{x} = 6{,}35$ giờ.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="0_3" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="0_3" data-val="0" type="button">Sai</button>
+            </div>
+          </div></article><article class="glass-card q-card"><div class="q-prompt">Câu 8 (SGK 3.15 · Trang 86). Tiền lãi đầu tư (triệu đồng) vào A ($2,5,8,6,4$) và B ($8,4,2,5,6$) trên các nhóm $[5;10),\dots,[25;30)$. Xét các mệnh đề:</div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">a) Tiền lãi trung bình ở lĩnh vực A là $18{,}5$ triệu đồng.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_0" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_0" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">b) Tiền lãi trung bình ở lĩnh vực B cao hơn lĩnh vực A.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_1" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_1" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">c) Độ lệch chuẩn của lĩnh vực A bằng $\sqrt{34} \approx 5{,}83$ triệu đồng.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_2" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_2" data-val="0" type="button">Sai</button>
+            </div>
+          </div><div class="tf-row">
+            <div style="flex:1; font-size:14px;">d) Đầu tư vào lĩnh vực B có mức độ rủi ro cao hơn lĩnh vực A.</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn" data-etf="1_3" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn" data-etf="1_3" data-val="0" type="button">Sai</button>
+            </div>
+          </div></article><h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN III. Trả lời ngắn (4 câu · 3,0 điểm)</h3><article class="glass-card q-card">
+          <div class="q-prompt">Câu 9 (SGK 3.16a · Tr. 86). Thành tích nhảy cao: $[170;172):3, [172;174):10, [174;176):6, [176;178):1$. Phương sai $s^2$ của mẫu số liệu bằng bao nhiêu?</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="0" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> $\bar{x} = 173{,}5\text{ cm}$, $s^2 = 2{,}35$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 10 (SGK 3.16a · Tr. 86). Độ lệch chuẩn $s$ (cm) của mẫu số liệu nhảy cao ở Câu 9 (làm tròn đến hàng phần trăm) là:</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="1" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> $s = \sqrt{2{,}35} \approx 1{,}53\text{ cm}$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 11 (SGK 3.17 · Tr. 86). Đo hiệu điện thế 10 lần của Bình: $[3{,}85;3{,}90):1, [3{,}90;3{,}95):3, [3{,}95;4{,}00):4, [4{,}00;4{,}05):2$. Độ lệch chuẩn $s_{\text{Bình}}$ (V, làm tròn đến hàng phần nghìn) là:</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="2" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> $\bar{x}_{\text{Bình}} = 3{,}96\text{ V}$, $s_{\text{Bình}}^2 = 0{,}002025 \Rightarrow s_{\text{Bình}} = 0{,}045\text{ V}$.</div>
+        </article><article class="glass-card q-card">
+          <div class="q-prompt">Câu 12 (SGK 3.15b · Tr. 86). Phương sai $s_B^2$ của tiền lãi ở lĩnh vực B trong Bài 3.15 bằng bao nhiêu?</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="3" type="text" value="" placeholder="Nhập số...">
+            
+          </div>
+          <div class="ex-sol hidden"><b>Lời giải:</b> $s_B^2 = 64{,}64$.</div>
+        </article></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL PDF A4 -->
+  <div id="pdfModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Xem trước phiếu tóm tắt PDF">
+    <div class="pdf-modal-bar">
+      <b style="font-size:14px;">📄 Phiếu Tóm Tắt Kiến Thức A4 · Bài tập cuối chương III</b>
+      <div style="display:flex; gap:8px; flex-wrap:wrap;">
+        <button id="btnDoPrint" class="btn btn-pdf btn-sm" type="button">🖨️ In / Lưu PDF</button>
+        <button id="btnDownloadPrintHtml" class="btn btn-soft btn-sm" type="button">⬇️ Tải phiếu in (.html)</button>
+        <button id="btnClosePdf" class="btn btn-dark btn-sm" type="button">✕ Đóng</button>
+      </div>
+    </div>
+    <div class="pdf-tip">
+      💡 <b>Mẹo in PDF:</b> Bấm <b>In / Lưu PDF</b> (chọn <i>Save as PDF</i>). Nếu trình duyệt chặn hộp thoại in trong khung xem trước, hãy bấm <b>Tải phiếu in (.html)</b> rồi mở tệp vừa tải bằng Chrome/Edge để in PDF A4 chuẩn nét!
+    </div>
+    <section id="printSheet"></section>
+  </div>
+
+  <!-- MODAL XÁC NHẬN ĐẶT LẠI TIẾN ĐỘ -->
+  <div id="resetModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-label="Xác nhận đặt lại tiến độ">
+    <div class="confirm-box">
+      <h3 style="font-size:16px; font-weight:800; color:var(--heading-ink); margin-bottom:8px;">↺ Đặt lại tiến độ tự học?</h3>
+      <p style="font-size:13.5px; color:var(--text-sub); margin-bottom:16px;">Toàn bộ dấu tích hoàn thành, chuỗi streak, nhiệm vụ mô phỏng và điểm bài tập của Bài tập cuối chương III sẽ được đưa về ban đầu.</p>
+      <div style="display:flex; justify-content:flex-end; gap:8px;">
+        <button id="btnCancelReset" class="btn btn-dark btn-sm" type="button">Huỷ</button>
+        <button id="btnConfirmReset" class="btn btn-danger-soft btn-sm" type="button">Đặt lại ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  (() => {
+    "use strict";
+
+    const STORAGE_KEY = 'toan12_c3_ontap_lms_v21';
+    const VIEW_ORDER = ['video', 'sgk', 'theory', 'sim', 'examples', 'drill', 'practice', 'vocab', 'exam'];
+
+    const I18N = {
+      vi: {
+        sbBrandTitle: 'Toán 12 · KNTT',
+        sbBrandSub: 'Chương III · Ôn tập (Tr. 85–86)',
+        lblProgress: 'Tiến độ tự học',
+        grpLearn: 'HỌC & KHÁM PHÁ',
+        grpSkill: 'RÈN KĨ NĂNG',
+        grpEval: 'ĐÁNH GIÁ',
+        bcPrefix: 'Toán 12 · Chương III · Ôn tập cuối chương',
+        h1: 'Bài tập cuối chương III',
+        goal: 'Tổng hợp toàn diện các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm: Khoảng biến thiên $R$, Khoảng tứ phân vị $\\Delta_Q$, Phương sai $s^2$ và Độ lệch chuẩn $s$ qua hệ thống bài tập 3.9–3.17.',
+        nav_video: 'Video bài giảng',
+        nav_sgk: 'Nội dung SGK',
+        nav_theory: 'Tóm tắt & Bẫy thi',
+        nav_sim: 'Mô phỏng & Nhiệm vụ',
+        nav_examples: 'Ví dụ (Gợi ý từng bước)',
+        nav_drill: 'Luyện phản xạ nhanh',
+        nav_practice: 'Bài tập rèn luyện',
+        nav_vocab: 'Từ vựng VI–EN',
+        nav_exam: 'Đề ôn tập 25 phút'
+      },
+      en: {
+        sbBrandTitle: 'Grade 12 Math · KNTT',
+        sbBrandSub: 'Chapter III · Review (pp. 85–86)',
+        lblProgress: 'Learning Progress',
+        grpLearn: 'LEARN & EXPLORE',
+        grpSkill: 'SKILL BUILDER',
+        grpEval: 'ASSESSMENT',
+        bcPrefix: 'Grade 12 Math · Ch. III · Chapter Review',
+        h1: 'Chapter III Review Exercises',
+        goal: 'Master all measures of dispersion for grouped data: Range $R$, Interquartile Range $\\Delta_Q$, Variance $s^2$, and Standard Deviation $s$ across textbook problems 3.9–3.17.',
+        nav_video: 'Lecture Video',
+        nav_sgk: 'Textbook Content',
+        nav_theory: 'Summary & Traps',
+        nav_sim: 'Interactive Lab & Missions',
+        nav_examples: 'Worked Examples (Hints)',
+        nav_drill: 'Rapid Reflex Drill',
+        nav_practice: 'Practice Problems',
+        nav_vocab: 'Vocabulary VI–EN',
+        nav_exam: '25-Min Review Test'
+      }
+    };
+
+    function defaultState() {
+      return {
+        visited: { video: true },
+        missions: { m1: false, m2: false, m3: false },
+        trapSolved: false,
+        drillCorrect: 0,
+        drillTotal: 0,
+        pracChosen: {},
+        streak: 0,
+        bestExamScore: null
+      };
+    }
+
+    function loadState() {
+      try {
+        const raw = window.localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        const parsed = JSON.parse(raw);
+        return Object.assign(defaultState(), parsed, {
+          visited: Object.assign({ video: true }, parsed.visited || {}),
+          missions: Object.assign({ m1: false, m2: false, m3: false }, parsed.missions || {}),
+          pracChosen: parsed.pracChosen || {}
+        });
+      } catch (e) { return defaultState(); }
+    }
+
+    let state = loadState();
+    function saveState() {
+      try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    let lang = 'vi';
+    let isDark = false;
+    let currentView = 'video';
+    let gpreset = 'tiger';
+
+    function fmt(n, d = 2) {
+      if (!Number.isFinite(n)) return '—';
+      const s = n.toFixed(d);
+      return lang === 'vi' ? s.replace('.', ',') : s;
+    }
+
+    function typesetEl(el) {
+      if (window.MathJax && MathJax.typesetPromise) {
+        MathJax.typesetPromise(el ? [el] : undefined).catch(() => {});
+      }
+    }
+
+    function updateProgressUI() {
+      const mDone = ['m1', 'm2', 'm3'].filter(k => state.missions[k]).length;
+      const pDone = Object.keys(state.pracChosen).length;
+      let pts = 0;
+      if (state.visited.sgk) pts += 1;
+      if (state.visited.theory) pts += 0.5;
+      if (state.trapSolved) pts += 1;
+      pts += (mDone / 3) * 2;
+      if (state.visited.examples) pts += 1;
+      if (state.drillCorrect >= 3) pts += 1.5; else pts += Math.min(1.5, state.drillCorrect * 0.5);
+      pts += (pDone / 6) * 1.5;
+      if (state.visited.vocab) pts += 0.5;
+      if (state.bestExamScore !== null) pts += 1;
+
+      const pct = Math.min(100, Math.round((pts / 10) * 100));
+      document.getElementById('progPercent').textContent = pct + '%';
+      document.getElementById('progFill').style.width = pct + '%';
+      document.getElementById('statStreak').textContent = String(state.streak);
+      document.getElementById('statBest').textContent = state.bestExamScore !== null ? `${fmt(state.bestExamScore, 1)}/10` : '—/10';
+
+      document.getElementById('meta-sgk').innerHTML = state.visited.sgk ? '<span class="sb-check">✓</span>' : '';
+      document.getElementById('meta-theory').innerHTML = state.trapSolved ? '<span class="sb-check">✓</span>' : (state.visited.theory ? '<span class="sb-chip">1/2</span>' : '');
+      document.getElementById('meta-sim').innerHTML = mDone === 3 ? '<span class="sb-check">✓</span>' : `<span class="sb-chip">${mDone}/3</span>`;
+      document.getElementById('meta-examples').innerHTML = state.visited.examples ? '<span class="sb-check">✓</span>' : '';
+      document.getElementById('meta-drill').innerHTML = state.drillCorrect >= 3 ? '<span class="sb-check">✓</span>' : `<span class="sb-chip">${state.drillCorrect}/3</span>`;
+      document.getElementById('meta-practice').innerHTML = pDone === 6 ? '<span class="sb-check">✓</span>' : `<span class="sb-chip">${pDone}/6</span>`;
+      document.getElementById('meta-vocab').innerHTML = state.visited.vocab ? '<span class="sb-check">✓</span>' : '';
+      document.getElementById('meta-exam').innerHTML = state.bestExamScore !== null ? `<span class="sb-chip done">${fmt(state.bestExamScore, 1)}đ</span>` : '';
+
+      document.getElementById('missionSummary').textContent = `Hoàn thành: ${mDone}/3`;
+      ['m1', 'm2', 'm3'].forEach((k, i) => {
+        const box = document.getElementById('mis-' + k);
+        const st = document.getElementById('mis-st-' + k);
+        if (state.missions[k]) {
+          box.classList.add('done');
+          st.textContent = `✓ Nhiệm vụ ${i + 1} · Hoàn thành`;
+        } else {
+          box.classList.remove('done');
+          st.textContent = `○ Nhiệm vụ ${i + 1}`;
+        }
+      });
+    }
+
+    function recordAnswer(isCorrect) {
+      if (isCorrect) state.streak += 1;
+      else state.streak = 0;
+      saveState();
+      updateProgressUI();
+    }
+
+    function switchView(viewId) {
+      if (!VIEW_ORDER.includes(viewId)) return;
+      currentView = viewId;
+      state.visited[viewId] = true;
+      saveState();
+
+      VIEW_ORDER.forEach(v => {
+        document.getElementById('view-' + v).classList.toggle('hidden', v !== viewId);
+      });
+      document.querySelectorAll('.sb-nav-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.view === viewId);
+      });
+
+      const dict = I18N[lang];
+      document.getElementById('bcCurrent').textContent = dict['nav_' + viewId] || viewId;
+      const idx = VIEW_ORDER.indexOf(viewId);
+      document.getElementById('btnPrevSection').disabled = idx <= 0;
+      document.getElementById('btnNextSection').disabled = idx >= VIEW_ORDER.length - 1;
+
+      document.body.classList.remove('mobile-nav-open');
+      document.getElementById('sidebarBackdrop').classList.add('hidden');
+      updateProgressUI();
+      if (viewId === 'sim') requestAnimationFrame(drawChap3Lab);
+      typesetEl(document.getElementById('view-' + viewId));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /* =====================================================================
+       VIEW 4: MÔ PHỎNG CANVAS CHƯƠNG III
+       ===================================================================== */
+    const C_PRESETS = {
+      tiger: {
+        title: 'Bài 3.9–3.13: Tuổi thọ 20 con hổ (năm)',
+        edges: [14, 15, 16, 17, 18, 19],
+        freqs: [1, 3, 8, 6, 2],
+        unit: 'năm',
+        minS: -1, maxS: 4, initS: 0,
+        note: 'Mẫu gốc: R = 5 năm, Q₁ = 16,125, Q₃ = 17,50 → ΔQ = 1,375; s ≈ 0,994 năm. Kéo thanh trượt để xem khi tần số thay đổi nhưng nhóm đầu/cuối giữ nguyên, R vẫn bằng 5!'
+      },
+      battery: {
+        title: 'Bài 3.14: Thời gian nghe nhạc của pin (giờ)',
+        edges: [5, 5.5, 6, 6.5, 7, 7.5],
+        freqs: [2, 8, 15, 10, 5],
+        unit: 'giờ',
+        minS: -2, maxS: 4, initS: 0,
+        note: 'Bài 3.14 (n=40): R = 2,5 giờ, Q₁ = 6, Q₃ = 6,75 → ΔQ = 0,75 giờ; x̄ = 6,35 giờ, s ≈ 0,527 giờ.'
+      },
+      invA: {
+        title: 'Bài 3.15: Tiền lãi đầu tư Lĩnh vực A (triệu đồng)',
+        edges: [5, 10, 15, 20, 25, 30],
+        freqs: [2, 5, 8, 6, 4],
+        unit: 'tr.đ',
+        minS: -2, maxS: 4, initS: 0,
+        note: 'Lĩnh vực A tập trung mạnh ở nhóm giữa [15; 20): x̄_A = 18,5 triệu đồng, s_A ≈ 5,83 triệu đồng (ổn định hơn B).'
+      },
+      invB: {
+        title: 'Bài 3.15: Tiền lãi đầu tư Lĩnh vực B (triệu đồng)',
+        edges: [5, 10, 15, 20, 25, 30],
+        freqs: [8, 4, 2, 5, 6],
+        unit: 'tr.đ',
+        minS: -2, maxS: 4, initS: 0,
+        note: 'Lĩnh vực B phân tán ra hai đầu (chữ U): x̄_B = 16,9 triệu đồng, s_B ≈ 8,04 triệu đồng (rủi ro cao hơn A).'
+      },
+      volt: {
+        title: 'Bài 3.17: Đo hiệu điện thế – An (0) vs Bình (+1)',
+        edges: [3.85, 3.90, 3.95, 4.00, 4.05],
+        freqs: [1, 6, 2, 1],
+        altFreqs: [1, 3, 4, 2],
+        unit: 'V',
+        minS: 0, maxS: 1, initS: 0,
+        note: 'Mức 0 là kết quả của An (s ≈ 0,0391 V), mức +1 là của Bình (s = 0,045 V). Vôn kế của An ổn định hơn!'
+      }
+    };
+
+    function computeStats(edges, freqs) {
+      const n = freqs.reduce((a, b) => a + b, 0);
+      const R = edges[edges.length - 1] - edges[0];
+      const mids = freqs.map((_, i) => (edges[i] + edges[i + 1]) / 2);
+      const mean = freqs.reduce((acc, m, i) => acc + m * mids[i], 0) / n;
+      const variance = freqs.reduce((acc, m, i) => acc + m * (mids[i] - mean) ** 2, 0) / n;
+      const sd = Math.sqrt(variance);
+
+      const cum = [];
+      let s = 0;
+      for (const f of freqs) { s += f; cum.push(s); }
+      function getQ(p) {
+        const pos = p * n;
+        for (let i = 0; i < cum.length; i++) {
+          if (cum[i] >= pos) {
+            const prev = i > 0 ? cum[i - 1] : 0;
+            return edges[i] + ((pos - prev) / freqs[i]) * (edges[i + 1] - edges[i]);
+          }
+        }
+        return edges[edges.length - 1];
+      }
+      const q1 = getQ(0.25), q3 = getQ(0.75);
+      return { n, R, q1, q3, iqr: q3 - q1, mean, variance, sd };
+    }
+
+    function checkChap3Missions(sVal) {
+      let changed = false;
+      if (gpreset === 'tiger' && !state.missions.m1) { state.missions.m1 = true; changed = true; }
+      if (gpreset === 'invB' && sVal === 0 && !state.missions.m2) { state.missions.m2 = true; changed = true; }
+      if (gpreset === 'volt' && sVal === 1 && !state.missions.m3) { state.missions.m3 = true; changed = true; }
+      if (changed) { saveState(); updateProgressUI(); }
+    }
+
+    function drawChap3Lab() {
+      const canvas = document.getElementById('chap3Canvas');
+      if (!canvas) return;
+      const wrap = canvas.parentElement;
+      const w = wrap.clientWidth, h = wrap.clientHeight;
+      if (!w || !h) return;
+
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = Math.round(w * dpr);
+      canvas.height = Math.round(h * dpr);
+      const ctx = canvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const cfg = C_PRESETS[gpreset];
+      const sl = document.getElementById('slSpread');
+      const sVal = Number(sl.value);
+
+      let freqs = cfg.freqs.slice();
+      if (gpreset === 'volt') {
+        document.getElementById('lblSlider').textContent = sVal === 0 ? 'Mẫu đang xem: An (0)' : 'Mẫu đang xem: Bình (+1)';
+        document.getElementById('valSlider').textContent = sVal === 0 ? 'An' : 'Bình';
+        if (sVal === 1) freqs = cfg.altFreqs.slice();
+      } else {
+        document.getElementById('lblSlider').textContent = 'Điều chỉnh tần số nhóm giữa';
+        document.getElementById('valSlider').textContent = (sVal > 0 ? '+' : '') + sVal;
+        const mid = Math.floor(freqs.length / 2);
+        freqs[mid] = Math.max(1, freqs[mid] + sVal * 2);
+      }
+
+      const st = computeStats(cfg.edges, freqs);
+      document.getElementById('roR').textContent = `${fmt(st.R, cfg.unit === 'V' ? 2 : 1)} ${cfg.unit}`;
+      document.getElementById('roIQR').textContent = `${fmt(st.iqr, cfg.unit === 'V' ? 3 : 2)} ${cfg.unit}`;
+      document.getElementById('roMean').textContent = `${fmt(st.mean, 2)} ${cfg.unit}`;
+      document.getElementById('roSD').textContent = `${fmt(st.sd, cfg.unit === 'V' ? 4 : 2)} ${cfg.unit}`;
+      document.getElementById('simNote').textContent = cfg.note;
+      checkChap3Missions(sVal);
+
+      const bgCol = isDark ? '#090f1d' : '#f8fbff';
+      const gridCol = isDark ? 'rgba(148,163,184,0.12)' : 'rgba(15,23,42,0.08)';
+      const axisCol = isDark ? '#94a3b8' : '#475569';
+      const textCol = isDark ? '#cbd5e1' : '#334155';
+
+      ctx.fillStyle = bgCol;
+      ctx.fillRect(0, 0, w, h);
+
+      const padL = 50, padR = 24, padT = 46, padB = 56;
+      const gW = w - padL - padR;
+      const gH = h - padT - padB;
+      const minE = cfg.edges[0], maxE = cfg.edges[cfg.edges.length - 1];
+      const maxF = Math.max(...freqs) + 2;
+
+      const mx = x => padL + ((x - minE) / (maxE - minE)) * gW;
+      const my = f => padT + ((maxF - f) / maxF) * gH;
+
+      // Title
+      ctx.fillStyle = isDark ? '#7dd3fc' : '#0369a1';
+      ctx.font = 'bold 13px Segoe UI, sans-serif';
+      ctx.fillText(cfg.title + ` (n = ${st.n})`, padL, 24);
+
+      // Grid lines
+      ctx.strokeStyle = gridCol; ctx.lineWidth = 1;
+      for (let i = 0; i <= 4; i++) {
+        const gy = padT + (i / 4) * gH;
+        ctx.beginPath(); ctx.moveTo(padL, gy); ctx.lineTo(w - padR, gy); ctx.stroke();
+      }
+
+      // Dispersion band [mean - s, mean + s]
+      const xL = Math.max(padL, mx(st.mean - st.sd));
+      const xR = Math.min(w - padR, mx(st.mean + st.sd));
+      ctx.fillStyle = isDark ? 'rgba(16,185,129,0.14)' : 'rgba(16,185,129,0.15)';
+      ctx.fillRect(xL, padT, xR - xL, gH);
+
+      // IQR band [Q1, Q3]
+      const qL = mx(st.q1), qR = mx(st.q3);
+      ctx.fillStyle = isDark ? 'rgba(245,158,11,0.16)' : 'rgba(245,158,11,0.18)';
+      ctx.fillRect(qL, padT + gH - 14, qR - qL, 14);
+
+      // Bars
+      for (let i = 0; i < freqs.length; i++) {
+        const x0 = mx(cfg.edges[i]), x1 = mx(cfg.edges[i + 1]);
+        const yTop = my(freqs[i]);
+        ctx.fillStyle = isDark ? 'rgba(56,189,248,0.68)' : 'rgba(2,132,199,0.75)';
+        ctx.strokeStyle = isDark ? '#7dd3fc' : '#0369a1';
+        ctx.lineWidth = 1.4;
+        ctx.fillRect(x0 + 2, yTop, Math.max(4, x1 - x0 - 4), padT + gH - yTop);
+        ctx.strokeRect(x0 + 2, yTop, Math.max(4, x1 - x0 - 4), padT + gH - yTop);
+
+        ctx.fillStyle = isDark ? '#f8fafc' : '#0f172a';
+        ctx.font = 'bold 12px Segoe UI, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillText(String(freqs[i]), (x0 + x1) / 2, yTop - 6);
+      }
+
+      // Mean vertical line
+      const xm = mx(st.mean);
+      ctx.save();
+      ctx.strokeStyle = '#059669'; ctx.lineWidth = 2.4;
+      ctx.setLineDash([6, 4]);
+      ctx.beginPath(); ctx.moveTo(xm, padT); ctx.lineTo(xm, padT + gH); ctx.stroke();
+      ctx.restore();
+
+      ctx.fillStyle = '#059669';
+      ctx.font = 'bold 11.5px Segoe UI, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(`x̄ = ${fmt(st.mean, 2)}`, xm, padT - 6);
+
+      // Axes & edge ticks
+      ctx.strokeStyle = axisCol; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.moveTo(padL, padT); ctx.lineTo(padL, padT + gH); ctx.lineTo(w - padR, padT + gH); ctx.stroke();
+
+      ctx.fillStyle = textCol; ctx.font = '11.5px Segoe UI, sans-serif'; ctx.textAlign = 'center';
+      cfg.edges.forEach(e => {
+        const px = mx(e);
+        ctx.fillText(fmt(e, cfg.unit === 'V' ? 2 : (e % 1 === 0 ? 0 : 1)), px, padT + gH + 17);
+      });
+
+      // Legend bottom
+      ctx.textAlign = 'left'; ctx.font = '11.5px Segoe UI, sans-serif';
+      ctx.fillStyle = '#059669';
+      ctx.fillText('■ Dải [x̄ − s ; x̄ + s]', padL, h - 10);
+      ctx.fillStyle = '#d97706';
+      ctx.fillText('■ Khoảng tứ phân vị [Q₁ ; Q₃]', padL + 150, h - 10);
+    }
+
+    /* =====================================================================
+       VIEW 5: 4 VÍ DỤ GỢI Ý TỪNG BƯỚC (3.14 – 3.17)
+       ===================================================================== */
+    const EXAMPLES_DATA = [
+      {
+        title: 'Ví dụ 1 (SGK Bài 3.14 · Trang 86) · Tính $R$, $\\Delta_Q$ và $s$ cho thời gian pin',
+        prob: 'Mẫu số liệu thời gian nghe nhạc (giờ) của $40$ điện thoại: $[5;5{,}5):2$, $[5{,}5;6):8$, $[6;6{,}5):15$, $[6{,}5;7):10$, $[7;7{,}5):5$.',
+        h1: 'Tính $R = a_6 - a_1 = 7{,}5 - 5$. Tìm tần số tích lũy: $2, 10, 25, 35, 40$.',
+        h2: '$Q_1$ ứng với vị trí $\\frac{40}{4}=10$ ($Q_1 = 6$); $Q_3$ ứng với vị trí $\\frac{3\\cdot 40}{4}=30$ thuộc nhóm $[6{,}5; 7)$.',
+        sol: '• $R = 2{,}5$ giờ.<br>• $Q_1 = 6$, $Q_3 = 6{,}5 + \\frac{30-25}{10}\\cdot 0{,}5 = 6{,}75 \\Rightarrow \\Delta_Q = 0{,}75$ giờ.<br>• $\\bar{x} = 6{,}35$ giờ, $s^2 = 0{,}2775 \\Rightarrow s \\approx 0{,}527$ giờ.'
+      },
+      {
+        title: 'Ví dụ 2 (SGK Bài 3.15 · Trang 86) · So sánh tiền lãi và độ rủi ro Lĩnh vực A & B',
+        prob: 'Tiền lãi (triệu đồng) trên 5 khoảng $[5;10), [10;15), [15;20), [20;25), [25;30)$. A: $2,5,8,6,4$; B: $8,4,2,5,6$.',
+        h1: 'Tính giá trị đại diện $7{,}5;\; 12{,}5;\; 17{,}5;\; 22{,}5;\; 27{,}5$ rồi tính $\\bar{x}_A$ và $\\bar{x}_B$ với $n=25$.',
+        h2: 'Tính phương sai $s_A^2, s_B^2$ và khai căn tìm $s_A, s_B$ để so sánh mức độ rủi ro.',
+        sol: '• $\\bar{x}_A = 18{,}5$ triệu đồng $&gt; \\bar{x}_B = 16{,}9$ triệu đồng $\\Rightarrow$ Lĩnh vực A cho lãi trung bình cao hơn.<br>• $s_A = \\sqrt{34} \\approx 5{,}83 &lt; s_B = \\sqrt{64{,}64} \\approx 8{,}04$ $\\Rightarrow$ Lĩnh vực B có độ phân tán tiền lãi cao hơn (rủi ro hơn).'
+      },
+      {
+        title: 'Ví dụ 3 (SGK Bài 3.16 · Trang 86) · Các số đặc trưng phân tán thành tích nhảy cao',
+        prob: 'Mức xà (cm) của $20$ VĐV: $[170;172):3$, $[172;174):10$, $[174;176):6$, $[176;178):1$.',
+        h1: 'Tần số tích lũy: $3, 13, 19, 20$. Xác định $Q_1$ tại vị trí $5$ và $Q_3$ tại vị trí $15$.',
+        h2: 'Tính $\\bar{x} = \\frac{3\\cdot 171 + 10\\cdot 173 + 6\\cdot 175 + 1\\cdot 177}{20} = 173{,}5$ cm rồi tính $s^2, s$.',
+        sol: '• $R = 8\\text{ cm}$; $Q_1 = 172{,}4\\text{ cm}$; $Q_3 = \\frac{524}{3} \\approx 174{,}67\\text{ cm} \\Rightarrow \\Delta_Q \\approx 2{,}27\\text{ cm}$.<br>• $s^2 = 2{,}35 \\Rightarrow s \\approx 1{,}53\\text{ cm}$. Thành tích của các VĐV khá đồng đều.'
+      },
+      {
+        title: 'Ví dụ 4 (SGK Bài 3.17 · Trang 86) · Đánh giá độ ổn định của hai vôn kế (An & Bình)',
+        prob: 'Đo hiệu điện thế (V) 10 lần trên $[3{,}85;3{,}90), [3{,}90;3{,}95), [3{,}95;4{,}00), [4{,}00;4{,}05)$. An: $1,6,2,1$; Bình: $1,3,4,2$.',
+        h1: 'Giá trị đại diện: $3{,}875;\; 3{,}925;\; 3{,}975;\; 4{,}025$. Tính $\\bar{x}_{\\text{An}}$ và $\\bar{x}_{\\text{Bình}}$.',
+        h2: 'Tính $s_{\\text{An}}$ và $s_{\\text{Bình}}$; vôn kế nào có $s$ nhỏ hơn thì đo ổn định hơn.',
+        sol: '• $\\bar{x}_{\\text{An}} = 3{,}94\\text{ V},\\; s_{\\text{An}} = \\sqrt{0{,}001525} \\approx 0{,}0391\\text{ V}$.<br>• $\\bar{x}_{\\text{Bình}} = 3{,}96\\text{ V},\\; s_{\\text{Bình}} = \\sqrt{0{,}002025} = 0{,}045\\text{ V}$.<br>• Vì $s_{\\text{An}} &lt; s_{\\text{Bình}}$ nên vôn kế của bạn An cho kết quả đo ổn định hơn.'
+      }
+    ];
+
+    function renderExamples() {
+      const box = document.getElementById('examplesContainer');
+      box.innerHTML = EXAMPLES_DATA.map((ex, i) => `
+        <article class="glass-card ex-card">
+          <div class="ex-title">${ex.title}</div>
+          <div class="ex-prob">${ex.prob}</div>
+          <div class="hint-bar">
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h1-${i}" type="button">💡 Gợi ý bước 1</button>
+            <button class="btn btn-soft btn-sm" data-ex-toggle="h2-${i}" type="button">🧭 Gợi ý bước 2</button>
+            <button class="btn btn-grad btn-sm" data-ex-toggle="sol-${i}" type="button">✅ Xem lời giải đầy đủ</button>
+          </div>
+          <div id="h1-${i}" class="hint-box hidden"><b>Gợi ý 1:</b> ${ex.h1}</div>
+          <div id="h2-${i}" class="hint-box hidden"><b>Gợi ý 2:</b> ${ex.h2}</div>
+          <div id="sol-${i}" class="ex-sol hidden">${ex.sol}</div>
+        </article>
+      `).join('');
+      box.querySelectorAll('[data-ex-toggle]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.exToggle);
+          target.classList.toggle('hidden');
+          typesetEl(target);
+        });
+      });
+    }
+
+    /* =====================================================================
+       VIEW 6: LUYỆN PHẢN XẠ NHANH (INFINITE DRILL)
+       ===================================================================== */
+    let currentDrillCat = 'all';
+    let currentDrill = null;
+    let drillAnswered = false;
+    function randInt(min, max) { return Math.floor(Math.random() * (max - min + 1)) + min; }
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function generateDrillQuestion(cat) {
+      const cats = ['range_iqr', 'var_sd', 'compare_risk', 'concept_trap'];
+      const chosen = cat === 'all' ? cats[randInt(0, cats.length - 1)] : cat;
+
+      if (chosen === 'range_iqr') {
+        const a1 = randInt(10, 20);
+        const h = randInt(2, 5);
+        const k = randInt(4, 6);
+        const R = h * k;
+        const ans = String(R);
+        const pool = new Set([ans, String(R - h), String(R + h), String(h)]);
+        while (pool.size < 4) pool.add(String(R + pool.size + 1));
+        const opts = shuffle(Array.from(pool));
+        return {
+          prompt: `Một mẫu số liệu ghép nhóm gồm $${k}$ nhóm có độ dài đều bằng $${h}$, bắt đầu từ nhóm $[${a1}; ${a1 + h})$. Khoảng biến thiên $R$ bằng:`,
+          options: opts,
+          correctIdx: opts.indexOf(ans),
+          exp: `Nhóm cuối kết thúc tại $${a1} + ${k}\\cdot ${h} = ${a1 + R}$, nên $R = ${a1 + R} - ${a1} = ${R}$.`
+        };
+      }
+
+      if (chosen === 'var_sd') {
+        const s2 = [4, 9, 16, 25, 36][randInt(0, 4)];
+        const s = Math.sqrt(s2);
+        const ans = String(s);
+        const pool = new Set([ans, String(s2), String(s + 1), String(Math.max(1, s - 1))]);
+        while (pool.size < 4) pool.add(String(s + pool.size + 2));
+        const opts = shuffle(Array.from(pool));
+        return {
+          prompt: `Một mẫu số liệu ghép nhóm có phương sai $s^2 = ${s2}$. Độ lệch chuẩn $s$ của mẫu số liệu đó bằng:`,
+          options: opts,
+          correctIdx: opts.indexOf(ans),
+          exp: `Độ lệch chuẩn $s = \\sqrt{s^2} = \\sqrt{${s2}} = ${s}$.`
+        };
+      }
+
+      if (chosen === 'compare_risk') {
+        const sA = (randInt(20, 45) / 10).toFixed(1).replace('.', ',');
+        const sB = (randInt(55, 85) / 10).toFixed(1).replace('.', ',');
+        const ans = 'Mẫu A ổn định hơn mẫu B';
+        const opts = shuffle([
+          ans,
+          'Mẫu B ổn định hơn mẫu A',
+          'Hai mẫu có độ ổn định như nhau',
+          'Không đủ dữ kiện so sánh'
+        ]);
+        return {
+          prompt: `Hai mẫu số liệu có cùng giá trị trung bình và độ lệch chuẩn lần lượt là $s_A = ${sA}$ và $s_B = ${sB}$. Kết luận nào đúng?`,
+          options: opts,
+          correctIdx: opts.indexOf(ans),
+          exp: `Vì $s_A = ${sA} < s_B = ${sB}$ nên mẫu A có độ phân tán nhỏ hơn, tức <b>ổn định hơn</b> mẫu B.`
+        };
+      }
+
+      const ans = 'Khoảng biến thiên R';
+      const opts = shuffle([
+        ans,
+        'Khoảng tứ phân vị ΔQ',
+        'Phương sai s²',
+        'Độ lệch chuẩn s'
+      ]);
+      return {
+        prompt: `Nếu giữ nguyên các khoảng ghép nhóm (mọi nhóm đều có tần số dương) và thay tất cả tần số bằng nhau, số đặc trưng nào <b>không thay đổi</b>?`,
+        options: opts,
+        correctIdx: opts.indexOf(ans),
+        exp: `$R = a_{k+1} - a_1$ chỉ phụ thuộc đầu mút ngoài cùng nên không đổi; còn $\\Delta_Q, s^2, s$ phụ thuộc vào tần số từng nhóm.`
+      };
+    }
+
+    function renderDrill() {
+      currentDrill = generateDrillQuestion(currentDrillCat);
+      drillAnswered = false;
+      document.getElementById('drillScorePill').textContent = `Đúng: ${state.drillCorrect} / ${state.drillTotal}`;
+      document.getElementById('drillStreakPill').textContent = `🔥 Chuỗi: ${state.streak}`;
+
+      const stage = document.getElementById('drillStage');
+      stage.innerHTML = `
+        <div class="q-prompt">${currentDrill.prompt}</div>
+        <div class="opt-grid">
+          ${currentDrill.options.map((op, idx) =>
+            `<button class="opt-btn" data-dopt="${idx}" type="button"><b>${String.fromCharCode(65 + idx)}.</b> ${op}</button>`
+          ).join('')}
+        </div>
+        <div id="drillExp" class="ex-sol hidden"></div>
+      `;
+      stage.querySelectorAll('[data-dopt]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (drillAnswered) return;
+          drillAnswered = true;
+          const idx = Number(btn.dataset.dopt);
+          const ok = idx === currentDrill.correctIdx;
+          state.drillTotal += 1;
+          if (ok) state.drillCorrect += 1;
+          recordAnswer(ok);
+          stage.querySelectorAll('[data-dopt]').forEach(b => {
+            const bi = Number(b.dataset.dopt);
+            if (bi === currentDrill.correctIdx) b.classList.add('correct');
+            else if (bi === idx && !ok) b.classList.add('wrong');
+          });
+          const exp = document.getElementById('drillExp');
+          exp.innerHTML = (ok ? '<b>✅ Chính xác!</b> ' : '<b>❌ Chưa đúng!</b> ') + currentDrill.exp;
+          exp.classList.remove('hidden');
+          document.getElementById('drillScorePill').textContent = `Đúng: ${state.drillCorrect} / ${state.drillTotal}`;
+          document.getElementById('drillStreakPill').textContent = `🔥 Chuỗi: ${state.streak}`;
+          typesetEl(exp);
+        });
+      });
+      typesetEl(stage);
+    }
+
+    /* =====================================================================
+       VIEW 7: 6 BÀI TẬP RÈN LUYỆN (SÁT SGK 3.9 – 3.14)
+       ===================================================================== */
+    const PRACTICE_QS = [
+      {
+        id: 'p1',
+        q: 'Câu 1 (SGK 3.9 · Tr. 85). Tuổi thọ $20$ con hổ: $[14;15):1, [15;16):3, [16;17):8, [17;18):6, [18;19):2$. Khoảng biến thiên của mẫu số liệu là:',
+        opts: ['$3$', '$4$', '$5$', '$6$'],
+        ans: 2,
+        exp: '$R = 19 - 14 = 5$.'
+      },
+      {
+        id: 'p2',
+        q: 'Câu 2 (SGK 3.10 · Tr. 85). Với bảng tuổi thọ $20$ con hổ trên, nhóm chứa tứ phân vị thứ nhất $Q_1$ là:',
+        opts: ['$[14; 15)$', '$[15; 16)$', '$[16; 17)$', '$[17; 18)$'],
+        ans: 2,
+        exp: '$\\frac{n}{4} = 5$. Tần số tích lũy lần lượt $1, 4, 12, 18, 20$, suy ra vị trí $5$ thuộc nhóm $[16; 17)$.'
+      },
+      {
+        id: 'p3',
+        q: 'Câu 3 (SGK 3.11 · Tr. 85). Với bảng tuổi thọ $20$ con hổ trên, nhóm chứa tứ phân vị thứ ba $Q_3$ là:',
+        opts: ['$[15; 16)$', '$[16; 17)$', '$[17; 18)$', '$[18; 19)$'],
+        ans: 2,
+        exp: '$\\frac{3n}{4} = 15$. Vì $12 < 15 \\le 18$ nên $Q_3$ thuộc nhóm $[17; 18)$.'
+      },
+      {
+        id: 'p4',
+        q: 'Câu 4 (SGK 3.12 · Tr. 85). Số đặc trưng nào KHÔNG sử dụng thông tin của nhóm số liệu đầu tiên và nhóm số liệu cuối cùng?',
+        opts: ['Khoảng biến thiên', 'Khoảng tứ phân vị', 'Phương sai', 'Độ lệch chuẩn'],
+        ans: 1,
+        exp: 'Khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ chỉ dựa vào nửa giữa của mẫu số liệu.'
+      },
+      {
+        id: 'p5',
+        q: 'Câu 5 (SGK 3.13 · Tr. 85). Nếu thay tất cả các tần số trong mẫu số liệu $20$ con hổ bằng $4$ thì số đặc trưng nào KHÔNG thay đổi?',
+        opts: ['Khoảng biến thiên', 'Khoảng tứ phân vị', 'Phương sai', 'Độ lệch chuẩn'],
+        ans: 0,
+        exp: 'Khoảng biến thiên $R = 19 - 14 = 5$ không phụ thuộc tần số (miễn nhóm đầu và cuối vẫn có tần số dương).'
+      },
+      {
+        id: 'p6',
+        q: 'Câu 6 (SGK 3.14 · Tr. 86). Thời gian nghe nhạc của pin ($n=40$): $[5;5{,}5):2, [5{,}5;6):8, [6;6{,}5):15, [6{,}5;7):10, [7;7{,}5):5$. Khoảng tứ phân vị $\\Delta_Q$ bằng:',
+        opts: ['$0{,}5$ giờ', '$0{,}75$ giờ', '$1{,}0$ giờ', '$2{,}5$ giờ'],
+        ans: 1,
+        exp: '$Q_1 = 6$ và $Q_3 = 6{,}75 \\Rightarrow \\Delta_Q = 6{,}75 - 6 = 0{,}75$ giờ.'
+      }
+    ];
+
+    function renderPractice() {
+      const box = document.getElementById('pracContainer');
+      box.innerHTML = PRACTICE_QS.map(item => {
+        const chosen = state.pracChosen[item.id];
+        const hasAns = chosen !== undefined;
+        return `
+          <article class="glass-card q-card">
+            <div class="q-prompt">${item.q}</div>
+            <div class="opt-grid">
+              ${item.opts.map((op, oi) => {
+                let cls = 'opt-btn';
+                if (hasAns) {
+                  if (oi === item.ans) cls += ' correct';
+                  else if (oi === chosen) cls += ' wrong';
+                }
+                return `<button class="${cls}" data-pq="${item.id}" data-po="${oi}" type="button"><b>${String.fromCharCode(65 + oi)}.</b> ${op}</button>`;
+              }).join('')}
+            </div>
+            <div class="ex-sol${hasAns ? '' : ' hidden'}"><b>Lời giải:</b> ${item.exp}</div>
+          </article>
+        `;
+      }).join('');
+      box.querySelectorAll('[data-pq]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const pid = btn.dataset.pq;
+          if (state.pracChosen[pid] !== undefined) return;
+          const oi = Number(btn.dataset.po);
+          const item = PRACTICE_QS.find(x => x.id === pid);
+          state.pracChosen[pid] = oi;
+          recordAnswer(oi === item.ans);
+          renderPractice();
+          typesetEl(box);
+        });
+      });
+    }
+
+    /* =====================================================================
+       VIEW 8: 12 TỪ VỰNG (TIẾNG ANH + IPA + 🔊 EN + TIẾNG VIỆT DẠNG CHỮ)
+       ===================================================================== */
+    const VOCAB = [
+      { en: 'Grouped Data', ipa: '/ɡruːpt ˈdeɪ.tə/', vi: 'Mẫu số liệu ghép nhóm', defVi: 'Dữ liệu được phân chia thành các khoảng nửa mở [aᵢ; aᵢ₊₁) kèm tần số tương ứng.' },
+      { en: 'Range', ipa: '/reɪndʒ/', vi: 'Khoảng biến thiên (R)', defVi: 'Hiệu giữa đầu mút phải của nhóm cuối cùng và đầu mút trái của nhóm đầu tiên.' },
+      { en: 'Interquartile Range (IQR)', ipa: '/ˌɪn.təˈkwɔː.taɪl reɪndʒ/', vi: 'Khoảng tứ phân vị (ΔQ)', defVi: 'Hiệu Q₃ − Q₁ đo độ phân tán của 50% số liệu nằm ở giữa mẫu.' },
+      { en: 'First Quartile (Q₁)', ipa: '/fɜːst ˈkwɔː.taɪl/', vi: 'Tứ phân vị thứ nhất (Q₁)', defVi: 'Giá trị chia 25% số liệu nhỏ nhất bên dưới và 75% bên trên.' },
+      { en: 'Third Quartile (Q₃)', ipa: '/θɜːd ˈkwɔː.taɪl/', vi: 'Tứ phân vị thứ ba (Q₃)', defVi: 'Giá trị chia 75% số liệu bên dưới và 25% số liệu lớn nhất bên trên.' },
+      { en: 'Cumulative Frequency', ipa: '/ˈkjuː.mjə.lə.tɪv ˈfriː.kwən.si/', vi: 'Tần số tích lũy', defVi: 'Tổng các tần số từ nhóm đầu tiên cho đến nhóm đang xét.' },
+      { en: 'Sample Variance', ipa: '/ˈsɑːm.pəl ˈveə.ri.əns/', vi: 'Phương sai mẫu (s²)', defVi: 'Trung bình cộng các bình phương độ lệch giữa giá trị đại diện và số trung bình.' },
+      { en: 'Standard Deviation', ipa: '/ˈstæn.dəd ˌdiː.viˈeɪ.ʃən/', vi: 'Độ lệch chuẩn (s)', defVi: 'Căn bậc hai số học của phương sai, có cùng đơn vị với mẫu số liệu gốc.' },
+      { en: 'Class Midpoint', ipa: '/klɑːs ˈmɪd.pɔɪnt/', vi: 'Giá trị đại diện của nhóm', defVi: 'Trung bình cộng hai đầu mút (aᵢ + aᵢ₊₁)/2 dùng để xấp xỉ các giá trị trong nhóm.' },
+      { en: 'Outlier', ipa: '/ˈaʊt.laɪ.ər/', vi: 'Giá trị ngoại lệ', defVi: 'Giá trị bất thường quá lớn hoặc quá nhỏ làm sai lệch khoảng biến thiên R.' },
+      { en: 'Stability / Consistency', ipa: '/stəˈbɪl.ə.ti/', vi: 'Độ ổn định', defVi: 'Mức độ tập trung đồng đều quanh trung bình (độ lệch chuẩn càng nhỏ càng ổn định).' },
+      { en: 'Dispersion / Spread', ipa: '/dɪˈspɜː.ʃən/', vi: 'Mức độ phân tán', defVi: 'Mức độ trải rộng hay biến động của các số liệu quanh giá trị trung tâm.' }
+    ];
+
+    function speakText(text, code) {
+      if (!('speechSynthesis' in window)) {
+        document.getElementById('ttsNotice').style.display = 'block';
+        return;
+      }
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = code; u.rate = 0.94; u.volume = 1.0;
+      const voices = window.speechSynthesis.getVoices();
+      const match = voices.find(v => v.lang && v.lang.toLowerCase().startsWith(code.slice(0, 2)));
+      if (match) u.voice = match;
+      window.speechSynthesis.speak(u);
+    }
+
+    function renderVocab() {
+      const grid = document.getElementById('vocabGrid');
+      grid.innerHTML = VOCAB.map((v, idx) => `
+        <article class="glass-card vocab-card">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:8px;">
+            <div class="vocab-en">${v.en}</div>
+            <button class="btn btn-dark btn-sm" data-tts-en="${idx}" type="button">🔊 EN</button>
+          </div>
+          <div class="vocab-ipa">${v.ipa}</div>
+          <div class="vocab-vi">${v.vi}</div>
+          <div class="vocab-def">${v.defVi}</div>
+        </article>
+      `).join('');
+      grid.querySelectorAll('[data-tts-en]').forEach(b => b.addEventListener('click', () => speakText(VOCAB[Number(b.dataset.ttsEn)].en, 'en-US')));
+    }
+
+    /* =====================================================================
+       VIEW 9: ĐỀ ÔN TẬP 25 PHÚT (6 TN + 2 Đ/S + 4 TLN = 10 ĐIỂM)
+       ===================================================================== */
+    const EX_MC = [
+      { q: 'Câu 1 (SGK 3.9). Tuổi thọ $20$ con hổ: $[14;15):1, [15;16):3, [16;17):8, [17;18):6, [18;19):2$. Khoảng biến thiên là:', opts: ['$3$', '$4$', '$5$', '$6$'], ans: 2, exp: '$R = 19 - 14 = 5$.' },
+      { q: 'Câu 2 (SGK 3.10). Nhóm chứa tứ phân vị thứ nhất $Q_1$ của mẫu số liệu $20$ con hổ là:', opts: ['$[14; 15)$', '$[15; 16)$', '$[16; 17)$', '$[17; 18)$'], ans: 2, exp: '$\\frac{n}{4}=5$ rơi vào nhóm $[16; 17)$.' },
+      { q: 'Câu 3 (SGK 3.11). Nhóm chứa tứ phân vị thứ ba $Q_3$ của mẫu số liệu $20$ con hổ là:', opts: ['$[15; 16)$', '$[16; 17)$', '$[17; 18)$', '$[18; 19)$'], ans: 2, exp: '$\\frac{3n}{4}=15$ rơi vào nhóm $[17; 18)$.' },
+      { q: 'Câu 4 (SGK 3.12). Số đặc trưng nào KHÔNG sử dụng thông tin của nhóm đầu tiên và nhóm cuối cùng?', opts: ['Khoảng biến thiên', 'Khoảng tứ phân vị', 'Phương sai', 'Độ lệch chuẩn'], ans: 1, exp: 'Khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ chỉ dùng nửa giữa dữ liệu.' },
+      { q: 'Câu 5 (SGK 3.13). Nếu thay tất cả các tần số của bảng tuổi thọ hổ bằng $4$ thì số đặc trưng nào KHÔNG đổi?', opts: ['Khoảng biến thiên', 'Khoảng tứ phân vị', 'Phương sai', 'Độ lệch chuẩn'], ans: 0, exp: 'Khoảng biến thiên $R = 19 - 14 = 5$ không đổi.' },
+      { q: 'Câu 6. Một mẫu số liệu ghép nhóm có phương sai $s^2 = 2{,}35\\text{ cm}^2$. Độ lệch chuẩn $s$ (làm tròn đến hàng phần trăm) là:', opts: ['$1{,}53\\text{ cm}$', '$2{,}35\\text{ cm}$', '$1{,}18\\text{ cm}$', '$5{,}52\\text{ cm}$'], ans: 0, exp: '$s = \\sqrt{2{,}35} \\approx 1{,}53\\text{ cm}$.' }
+    ];
+
+    const EX_TF = [
+      {
+        q: 'Câu 7 (SGK 3.14 · Trang 86). Thời gian nghe nhạc của pin ($n = 40$): $[5;5{,}5):2, [5{,}5;6):8, [6;6{,}5):15, [6{,}5;7):10, [7;7{,}5):5$. Xét tính Đúng/Sai:',
+        items: [
+          { t: 'a) Khoảng biến thiên của mẫu số liệu là $2{,}5$ giờ.', ans: true, exp: '$R = 7{,}5 - 5 = 2{,}5$ giờ.' },
+          { t: 'b) Tứ phân vị thứ nhất $Q_1 = 6$ giờ.', ans: true, exp: '$\\frac{n}{4} = 10$ đúng bằng tần số tích lũy hết nhóm $[5{,}5; 6)$ nên $Q_1 = 6$.' },
+          { t: 'c) Khoảng tứ phân vị $\\Delta_Q = 1{,}25$ giờ.', ans: false, exp: 'Sai! $Q_3 = 6{,}75$ nên $\\Delta_Q = 6{,}75 - 6 = 0{,}75$ giờ.' },
+          { t: 'd) Thời gian nghe nhạc trung bình $\\bar{x} = 6{,}35$ giờ.', ans: true, exp: 'Đúng! $\\bar{x} = 6{,}35$ giờ.' }
+        ]
+      },
+      {
+        q: 'Câu 8 (SGK 3.15 · Trang 86). Tiền lãi đầu tư (triệu đồng) vào A ($2,5,8,6,4$) và B ($8,4,2,5,6$) trên các nhóm $[5;10),\\dots,[25;30)$. Xét các mệnh đề:',
+        items: [
+          { t: 'a) Tiền lãi trung bình ở lĩnh vực A là $18{,}5$ triệu đồng.', ans: true, exp: 'Đúng! $\\bar{x}_A = 18{,}5$ triệu đồng.' },
+          { t: 'b) Tiền lãi trung bình ở lĩnh vực B cao hơn lĩnh vực A.', ans: false, exp: 'Sai! $\\bar{x}_B = 16{,}9 < 18{,}5$.' },
+          { t: 'c) Độ lệch chuẩn của lĩnh vực A bằng $\\sqrt{34} \\approx 5{,}83$ triệu đồng.', ans: true, exp: 'Đúng! $s_A^2 = 34 \\Rightarrow s_A \\approx 5{,}83$.' },
+          { t: 'd) Đầu tư vào lĩnh vực B có mức độ rủi ro cao hơn lĩnh vực A.', ans: true, exp: 'Đúng! $s_B \\approx 8{,}04 > s_A \\approx 5{,}83$.' }
+        ]
+      }
+    ];
+
+    const EX_SA = [
+      { q: 'Câu 9 (SGK 3.16a · Tr. 86). Thành tích nhảy cao: $[170;172):3, [172;174):10, [174;176):6, [176;178):1$. Phương sai $s^2$ của mẫu số liệu bằng bao nhiêu?', ans: 2.35, tol: 0.02, exp: '$\\bar{x} = 173{,}5\\text{ cm}$, $s^2 = 2{,}35$.' },
+      { q: 'Câu 10 (SGK 3.16a · Tr. 86). Độ lệch chuẩn $s$ (cm) của mẫu số liệu nhảy cao ở Câu 9 (làm tròn đến hàng phần trăm) là:', ans: 1.53, tol: 0.02, exp: '$s = \\sqrt{2{,}35} \\approx 1{,}53\\text{ cm}$.' },
+      { q: 'Câu 11 (SGK 3.17 · Tr. 86). Đo hiệu điện thế 10 lần của Bình: $[3{,}85;3{,}90):1, [3{,}90;3{,}95):3, [3{,}95;4{,}00):4, [4{,}00;4{,}05):2$. Độ lệch chuẩn $s_{\\text{Bình}}$ (V, làm tròn đến hàng phần nghìn) là:', ans: 0.045, tol: 0.002, exp: '$\\bar{x}_{\\text{Bình}} = 3{,}96\\text{ V}$, $s_{\\text{Bình}}^2 = 0{,}002025 \\Rightarrow s_{\\text{Bình}} = 0{,}045\\text{ V}$.' },
+      { q: 'Câu 12 (SGK 3.15b · Tr. 86). Phương sai $s_B^2$ của tiền lãi ở lĩnh vực B trong Bài 3.15 bằng bao nhiêu?', ans: 64.64, tol: 0.05, exp: '$s_B^2 = 64{,}64$.' }
+    ];
+
+    let examMode = 'real', examSubmitted = false;
+    let exMcAns = {}, exTfAns = {}, exSaAns = {};
+    let timerSec = 25 * 60, timerId = null;
+
+    function formatTimer(s) { return `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`; }
+
+    function renderExam() {
+      const box = document.getElementById('examContainer');
+      let html = '<h3 style="font-size:15px; font-weight:800; color:var(--sky-300);">PHẦN I. Trắc nghiệm nhiều lựa chọn (6 câu · 3,0 điểm)</h3>';
+      EX_MC.forEach((item, i) => {
+        const sel = exMcAns[i];
+        const showKey = examSubmitted || (examMode === 'practice' && sel !== undefined);
+        html += `<article class="glass-card q-card">
+          <div class="q-prompt">${item.q}</div>
+          <div class="opt-grid">
+            ${item.opts.map((op, oi) => {
+              let cls = 'opt-btn';
+              if (showKey) { if (oi === item.ans) cls += ' correct'; else if (oi === sel) cls += ' wrong'; }
+              else if (oi === sel) cls += ' selected';
+              return `<button class="${cls}" data-emc="${i}" data-eo="${oi}" type="button"><b>${String.fromCharCode(65 + oi)}.</b> ${op}</button>`;
+            }).join('')}
+          </div>
+          <div class="ex-sol${showKey ? '' : ' hidden'}"><b>Giải thích:</b> ${item.exp}</div>
+        </article>`;
+      });
+
+      html += '<h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN II. Trắc nghiệm Đúng / Sai (2 câu · 4,0 điểm)</h3>';
+      EX_TF.forEach((blk, bi) => {
+        html += `<article class="glass-card q-card"><div class="q-prompt">${blk.q}</div>`;
+        blk.items.forEach((it, ii) => {
+          const key = `${bi}_${ii}`, sel = exTfAns[key];
+          const showKey = examSubmitted || (examMode === 'practice' && sel !== undefined);
+          let rowCls = 'tf-row' + (showKey && sel !== undefined ? (sel === it.ans ? ' ok' : ' bad') : '');
+          html += `<div class="${rowCls}">
+            <div style="flex:1; font-size:14px;">${it.t}</div>
+            <div style="display:flex; gap:6px; flex-shrink:0;">
+              <button class="tf-btn${sel === true ? ' sel' : ''}" data-etf="${key}" data-val="1" type="button">Đúng</button>
+              <button class="tf-btn${sel === false ? ' sel' : ''}" data-etf="${key}" data-val="0" type="button">Sai</button>
+            </div>
+          </div>`;
+          if (showKey) html += `<div style="font-size:12.5px; color:var(--text-sub); margin:4px 0 0 8px;">→ Đáp án: <b>${it.ans ? 'Đúng' : 'Sai'}</b>. ${it.exp}</div>`;
+        });
+        html += '</article>';
+      });
+
+      html += '<h3 style="font-size:15px; font-weight:800; color:var(--sky-300); margin-top:8px;">PHẦN III. Trả lời ngắn (4 câu · 3,0 điểm)</h3>';
+      EX_SA.forEach((item, i) => {
+        const val = exSaAns[i] || '';
+        html += `<article class="glass-card q-card">
+          <div class="q-prompt">${item.q}</div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <input class="sa-input" data-esa="${i}" type="text" value="${val}" placeholder="Nhập số..." ${examSubmitted ? 'disabled' : ''} />
+            ${examSubmitted ? `<span class="badge badge-alt">Đáp án chuẩn: ${fmt(item.ans, item.ans === 0.045 ? 3 : 2)}</span>` : ''}
+          </div>
+          <div class="ex-sol${examSubmitted ? '' : ' hidden'}"><b>Lời giải:</b> ${item.exp}</div>
+        </article>`;
+      });
+
+      box.innerHTML = html;
+      box.querySelectorAll('[data-emc]').forEach(b => b.addEventListener('click', () => {
+        if (examSubmitted) return;
+        const i = Number(b.dataset.emc), oi = Number(b.dataset.eo);
+        if (examMode === 'practice' && exMcAns[i] !== undefined) return;
+        exMcAns[i] = oi; renderExam();
+      }));
+      box.querySelectorAll('[data-etf]').forEach(b => b.addEventListener('click', () => {
+        if (examSubmitted) return;
+        const k = b.dataset.etf, v = b.dataset.val === '1';
+        if (examMode === 'practice' && exTfAns[k] !== undefined) return;
+        exTfAns[k] = v; renderExam();
+      }));
+      box.querySelectorAll('[data-esa]').forEach(inp => inp.addEventListener('input', () => { exSaAns[Number(inp.dataset.esa)] = inp.value; }));
+      typesetEl(box);
+    }
+
+    function submitExam() {
+      examSubmitted = true;
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      let s1 = 0, s2 = 0, s3 = 0;
+      EX_MC.forEach((it, i) => { if (exMcAns[i] === it.ans) s1 += 0.5; });
+      EX_TF.forEach((blk, bi) => {
+        let c = 0; blk.items.forEach((it, ii) => { if (exTfAns[`${bi}_${ii}`] === it.ans) c++; });
+        s2 += [0, 0.2, 0.5, 1.0, 2.0][c];
+      });
+      EX_SA.forEach((it, i) => {
+        const num = parseFloat(String(exSaAns[i] || '').replace(',', '.').trim());
+        if (Number.isFinite(num) && Math.abs(num - it.ans) <= it.tol) s3 += 0.75;
+      });
+      const total = Math.round((s1 + s2 + s3) * 100) / 100;
+      if (state.bestExamScore === null || total > state.bestExamScore) state.bestExamScore = total;
+      saveState(); updateProgressUI();
+      const banner = document.getElementById('scoreBanner');
+      banner.classList.remove('hidden');
+      banner.innerHTML = `
+        <div>
+          <div style="font-size:18px; font-weight:800; color:var(--emerald-300);">🎉 Điểm bài làm: ${fmt(total, 2)} / 10 điểm</div>
+          <div style="font-size:13px; color:var(--text-sub);">Phần I: ${fmt(s1, 2)}/3,0 · Phần II: ${fmt(s2, 2)}/4,0 · Phần III: ${fmt(s3, 2)}/3,0</div>
+        </div>
+        <button id="btnRetryFromBanner" class="btn btn-primary btn-sm" type="button">↺ Làm đề mới</button>
+      `;
+      document.getElementById('btnRetryFromBanner').addEventListener('click', resetExam);
+      renderExam();
+    }
+
+    function resetExam() {
+      examSubmitted = false; exMcAns = {}; exTfAns = {}; exSaAns = {};
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      timerSec = 25 * 60;
+      document.getElementById('timerDisplay').textContent = formatTimer(timerSec);
+      document.getElementById('btnStartTimer').textContent = '▶ Bắt đầu';
+      document.getElementById('scoreBanner').classList.add('hidden');
+      renderExam();
+    }
+
+    function buildSummaryHtml() {
+      return `
+        <h1>PHIẾU TÓM TẮT KIẾN THỨC TOÁN 12 (KNTT) · CHƯƠNG III · ÔN TẬP CUỐI CHƯƠNG</h1>
+        <p><b>Chủ đề:</b> Các số đặc trưng đo mức độ phân tán của mẫu số liệu ghép nhóm (SGK Trang 85–86)</p>
+        <h2>1. Công thức trọng tâm</h2>
+        <ul>
+          <li><b>Khoảng biến thiên:</b> $R = a_{k+1} - a_1$.</li>
+          <li><b>Khoảng tứ phân vị:</b> $\\Delta_Q = Q_3 - Q_1$, với $Q_p = a_m + \\frac{\\frac{pn}{4} - cf_{m-1}}{m_m}(a_{m+1}-a_m)$.</li>
+          <li><b>Phương sai &amp; Độ lệch chuẩn:</b> $s^2 = \\frac{1}{n}\\sum m_i x_i^2 - (\\bar{x})^2$, $s = \\sqrt{s^2}$.</li>
+        </ul>
+        <h2>2. Đáp án nhanh Bài tập cuối chương III (3.9 – 3.17)</h2>
+        <ul>
+          <li><b>Trắc nghiệm:</b> 3.9 C ($5$), 3.10 C ($[16;17)$), 3.11 C ($[17;18)$), 3.12 B ($\\Delta_Q$), 3.13 A ($R$).</li>
+          <li><b>3.14 (Pin):</b> $R=2{,}5\\text{ h},\\; \\Delta_Q=0{,}75\\text{ h},\\; s\\approx 0{,}527\\text{ h}$.</li>
+          <li><b>3.15 (Đầu tư):</b> $\\bar{x}_A=18{,}5 &gt; \\bar{x}_B=16{,}9$; $s_A\\approx 5{,}83 &lt; s_B\\approx 8{,}04$.</li>
+          <li><b>3.16 (Nhảy cao):</b> $R=8\\text{ cm},\\; \\Delta_Q\\approx 2{,}27\\text{ cm},\\; s\\approx 1{,}53\\text{ cm}$.</li>
+          <li><b>3.17 (Vôn kế):</b> $s_{\\text{An}}\\approx 0{,}0391\\text{ V} &lt; s_{\\text{Bình}}=0{,}045\\text{ V}$ $\\Rightarrow$ An đo ổn định hơn.</li>
+        </ul>
+      `;
+    }
+
+    function downloadStandalonePrintHtml() {
+      const docHtml = `<!DOCTYPE html><html lang="vi"><head><meta charset="UTF-8"><title>Phiếu A4 - Toán 12 Chương III Ôn tập</title>
+      <script>window.MathJax={tex:{inlineMath:[['$','$']]}};<\/script>
+      <script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"><\/script>
+      <style>body{font-family:"Segoe UI",Roboto,Arial,sans-serif;max-width:800px;margin:24px auto;padding:0 18px;color:#0f172a;line-height:1.6}h1{font-size:18px;color:#0369a1;border-bottom:2px solid #0284c7;padding-bottom:6px}h2{font-size:15px;color:#0f766e;margin-top:16px}</style>
+      </head><body>${buildSummaryHtml()}</body></html>`;
+      const blob = new Blob([docHtml], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = 'phieu-tom-tat-toan-12-c3-on-tap.html';
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1500);
+    }
+
+    function applyTheme(dark) {
+      isDark = dark;
+      document.body.classList.toggle('dark-theme', dark);
+      document.getElementById('btnLight').classList.toggle('active', !dark);
+      document.getElementById('btnDark').classList.toggle('active', dark);
+      drawChap3Lab();
+    }
+
+    document.querySelectorAll('.sb-nav-btn').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
+    document.getElementById('btnPrevSection').addEventListener('click', () => { const i = VIEW_ORDER.indexOf(currentView); if (i > 0) switchView(VIEW_ORDER[i - 1]); });
+    document.getElementById('btnNextSection').addEventListener('click', () => { const i = VIEW_ORDER.indexOf(currentView); if (i < VIEW_ORDER.length - 1) switchView(VIEW_ORDER[i + 1]); });
+    document.getElementById('btnCollapseSidebar').addEventListener('click', () => {
+      document.body.classList.toggle('sidebar-collapsed');
+      document.getElementById('btnCollapseSidebar').textContent = document.body.classList.contains('sidebar-collapsed') ? '»' : '«';
+      setTimeout(drawChap3Lab, 240);
+    });
+    document.getElementById('btnMobileMenu').addEventListener('click', () => {
+      document.body.classList.add('mobile-nav-open');
+      document.getElementById('sidebarBackdrop').classList.remove('hidden');
+    });
+    document.getElementById('sidebarBackdrop').addEventListener('click', () => {
+      document.body.classList.remove('mobile-nav-open');
+      document.getElementById('sidebarBackdrop').classList.add('hidden');
+    });
+    document.getElementById('btnLight').addEventListener('click', () => applyTheme(false));
+    document.getElementById('btnDark').addEventListener('click', () => applyTheme(true));
+    document.getElementById('btnMiniTheme').addEventListener('click', () => applyTheme(!isDark));
+
+    document.querySelectorAll('[data-sgk-rev]').forEach(b => b.addEventListener('click', () => {
+      const el = document.getElementById(b.dataset.sgkRev); el.classList.toggle('hidden'); typesetEl(el);
+    }));
+
+    document.querySelectorAll('.bug-step-btn').forEach(b => b.addEventListener('click', () => {
+      const idx = Number(b.dataset.bug);
+      const fb = document.getElementById('bugFeedback');
+      document.querySelectorAll('.bug-step-btn').forEach(x => x.classList.remove('ok', 'bad'));
+      if (idx === 3) {
+        b.classList.add('ok');
+        fb.innerHTML = '<b>✅ Chính xác! Bạn đã bắt đúng bẫy thi!</b> Bước 4 quên khai căn phương sai: $s_B = \\sqrt{64{,}64} \\approx 8{,}04$ triệu đồng chứ không phải $64{,}64$!';
+        state.trapSolved = true; recordAnswer(true);
+      } else {
+        b.classList.add('bad');
+        fb.innerHTML = '<b>❌ Bước này tính đúng!</b> Gợi ý: Kiểm tra bước kết luận cuối cùng giữa Phương sai ($s^2$) và Độ lệch chuẩn ($s$).';
+        recordAnswer(false);
+      }
+      fb.classList.remove('hidden'); typesetEl(fb);
+    }));
+
+    document.querySelectorAll('.preset-btn').forEach(b => b.addEventListener('click', () => {
+      gpreset = b.dataset.gpreset;
+      document.querySelectorAll('.preset-btn').forEach(x => {
+        x.classList.toggle('btn-primary', x === b);
+        x.classList.toggle('btn-soft', x !== b);
+      });
+      const cfg = C_PRESETS[gpreset];
+      const sl = document.getElementById('slSpread');
+      sl.min = cfg.minS; sl.max = cfg.maxS; sl.step = 1; sl.value = cfg.initS;
+      drawChap3Lab();
+    }));
+    document.getElementById('slSpread').addEventListener('input', drawChap3Lab);
+
+    document.querySelectorAll('.drill-cat').forEach(b => b.addEventListener('click', () => {
+      currentDrillCat = b.dataset.dcat;
+      document.querySelectorAll('.drill-cat').forEach(x => {
+        x.classList.toggle('btn-primary', x === b);
+        x.classList.toggle('btn-soft', x !== b);
+      });
+      renderDrill();
+    }));
+    document.getElementById('btnNextDrill').addEventListener('click', renderDrill);
+
+    document.getElementById('btnExamReal').addEventListener('click', () => { examMode = 'real'; document.getElementById('btnExamReal').classList.add('active'); document.getElementById('btnExamPractice').classList.remove('active'); renderExam(); });
+    document.getElementById('btnExamPractice').addEventListener('click', () => { examMode = 'practice'; document.getElementById('btnExamPractice').classList.add('active'); document.getElementById('btnExamReal').classList.remove('active'); renderExam(); });
+    document.getElementById('btnStartTimer').addEventListener('click', () => {
+      if (examSubmitted) return;
+      if (timerId) { clearInterval(timerId); timerId = null; document.getElementById('btnStartTimer').textContent = '▶ Tiếp tục'; }
+      else {
+        document.getElementById('btnStartTimer').textContent = '⏸ Tạm dừng';
+        timerId = setInterval(() => {
+          timerSec -= 1; document.getElementById('timerDisplay').textContent = formatTimer(Math.max(0, timerSec));
+          if (timerSec <= 0) submitExam();
+        }, 1000);
+      }
+    });
+    document.getElementById('btnResetExam').addEventListener('click', resetExam);
+    document.getElementById('btnSubmitExam').addEventListener('click', submitExam);
+
+    function openPdfModal() { const sheet = document.getElementById('printSheet'); sheet.innerHTML = buildSummaryHtml(); document.getElementById('pdfModal').classList.remove('hidden'); typesetEl(sheet); }
+    document.getElementById('btnExportPdf').addEventListener('click', openPdfModal);
+    document.getElementById('btnMiniPdf').addEventListener('click', openPdfModal);
+    document.getElementById('btnClosePdf').addEventListener('click', () => document.getElementById('pdfModal').classList.add('hidden'));
+    document.getElementById('btnDoPrint').addEventListener('click', () => window.print());
+    document.getElementById('btnDownloadPrintHtml').addEventListener('click', downloadStandalonePrintHtml);
+
+    document.getElementById('btnAskResetProg').addEventListener('click', () => document.getElementById('resetModal').classList.remove('hidden'));
+    document.getElementById('btnCancelReset').addEventListener('click', () => document.getElementById('resetModal').classList.add('hidden'));
+    document.getElementById('btnConfirmReset').addEventListener('click', () => {
+      state = defaultState(); saveState(); document.getElementById('resetModal').classList.add('hidden');
+      renderPractice(); renderDrill(); resetExam(); updateProgressUI();
+    });
+
+    window.addEventListener('resize', () => { if (currentView === 'sim') drawChap3Lab(); });
+    setTimeout(() => { if (!(window.MathJax && MathJax.typesetPromise)) document.getElementById('mjNotice').style.display = 'block'; }, 8000);
+
+    renderExamples();
+    renderDrill();
+    renderPractice();
+    renderVocab();
+    renderExam();
+    updateProgressUI();
+    switchView('video');
+  })();
+  </script>
+
+  <script data-v21="1">
+  (function() {
+    const LESSON_CODE = "Ôn tập C3";
+    const LESSON_TITLE = "Bài tập cuối chương III";
+    const DEFAULT_WEBHOOK_URL = "https://script.google.com/macros/s/AKfycbxHKrWBBTdDg7uj7tNDDTEWYQjMMsKSMvZd-sUUdC5Vez2ib8lNpxpHIdjaqDpDGEcPCA/exec";
+    const LESSON_VIDEOS = [{"title":"Bài tập Khoảng biến thiên khoảng tứ phân vị","url":"https://drive.google.com/file/d/1l5Y_RTkui6KDSplIcdf1TDNjal6LlRWk/view"},{"title":"Bài tập 3.12-3.13","url":"https://drive.google.com/file/d/1ydja1xkkhxT1pIjge7Yre5uUqirZ6DY_/view"},{"title":"Bài tập 3.14-3.16","url":"https://drive.google.com/file/d/1-VHRyO3RbWsKvmc25opOc_mhm89d8yCJ/view"},{"title":"Bài tập 3.15","url":"https://drive.google.com/file/d/1VBPfS9jKPXITGSTPNKVH_EFYM6xugeQb/view"},{"title":"Bài tập 3.17","url":"https://drive.google.com/file/d/1KGmEjcQhtUsSebjfnYJv10_IyfobZKm6/view"}];
+
+    const WEBHOOK_KEY = 'toan12_c3_ontap_webhook_url';
+    const NAME_KEY = 'toan12_c3_ontap_stu_name';
+    const CLASS_KEY = 'toan12_c3_ontap_stu_class';
+    const LANG_KEY = 'toan12_c3_ontap_pref_lang';
+
+    const V21_META = {
+      sgk_id: "view-sgk",
+      theory_id: "view-theory",
+      vi_vid_title: "🎬 Video tổng ôn & chữa đề: Bài tập cuối chương III",
+      en_vid_title: "🎬 Lecture Videos: Chapter III Review Exercises",
+      en_h1: "Chapter III Review Exercises",
+      en_goal: "Master all measures of dispersion for grouped data: Range $R$, Interquartile Range $\\Delta_Q$, Variance $s^2$, and Standard Deviation $s$ across textbook problems 3.9–3.17.",
+      en_sgk: "<div class='glass-card sgk-card'><div class='sgk-step-head'><span class='sgk-pill pill-sec'>PART A · MULTIPLE CHOICE (3.9–3.13)</span><h3 style='font-size:16px;'>Lifespan of 20 Tigers (Page 85)</h3></div><div class='sgk-box key-rule'><p>• <b>3.9:</b> Range $R = 19 - 14 = 5$ (<b>C</b>).<br>• <b>3.10:</b> Group containing $Q_1$ ($n/4=5$): $[16; 17)$ (<b>C</b>).<br>• <b>3.11:</b> Group containing $Q_3$ ($3n/4=15$): $[17; 18)$ (<b>C</b>).<br>• <b>3.12:</b> Measure not using the first/last group: <b>Interquartile Range</b> (<b>B</b>).<br>• <b>3.13:</b> Unchanged if all frequencies become $4$: <b>Range</b> $R=5$ (<b>A</b>).</p></div></div><div class='glass-card sgk-card'><div class='sgk-step-head'><span class='sgk-pill pill-warm'>PART B · FREE RESPONSE (3.14–3.17)</span><h3 style='font-size:16px;'>Summary Answers (Page 86)</h3></div><div class='sgk-box prac-box'><p>• <b>3.14 (Battery, n=40):</b> $R=2.5$, $\\Delta_Q=0.75$, $\\bar{x}=6.35$, $s\\approx 0.527$ hours.<br>• <b>3.15 (Investment A vs B):</b> $\\bar{x}_A=18.5 > \\bar{x}_B=16.9$; $s_A\\approx 5.83 < s_B\\approx 8.04$ (B is riskier).<br>• <b>3.16 (High Jump):</b> $R=8\\text{ cm}$, $\\Delta_Q\\approx 2.27\\text{ cm}$, $s\\approx 1.53\\text{ cm}$.<br>• <b>3.17 (Voltmeters):</b> $s_{\\text{An}}\\approx 0.0391\\text{ V} < s_{\\text{Bình}}=0.045\\text{ V}$ (An's voltmeter is more consistent).</p></div></div>",
+      en_theory: "<div class='glass-card theory-card'><h3>Chapter III Dispersion Formulas</h3><p>• <b>Range:</b> $R = a_{k+1} - a_1$ (sensitive to outliers, independent of middle frequencies).<br>• <b>Interquartile Range:</b> $\\Delta_Q = Q_3 - Q_1$ (resistant to extreme groups).<br>• <b>Variance &amp; SD:</b> $s^2 = \\frac{1}{n}\\sum m_i x_i^2 - (\\bar{x})^2$, $s = \\sqrt{s^2}$ (smaller $s$ means higher consistency).</p></div>"
+    };
+
+    const V21_PHRASES = [
+      ["Bài tập cuối chương III", "Chapter III Review Exercises"],
+      ["Toán 12 · Chương III · Ôn tập cuối chương", "Grade 12 Math · Ch. III · Chapter Review"],
+      ["Toán 12 · KNTT", "Grade 12 Math · KNTT"],
+      ["Chương III · Ôn tập (Tr. 85–86)", "Chapter III · Review (pp. 85–86)"],
+      ["HỌC & KHÁM PHÁ", "LEARN & EXPLORE"],
+      ["RÈN KĨ NĂNG", "SKILL BUILDER"],
+      ["ĐÁNH GIÁ", "ASSESSMENT"],
+      ["Tiến độ tự học", "Learning Progress"],
+      ["Video bài giảng", "Lecture Video"],
+      ["Nội dung SGK", "Textbook Content"],
+      ["Tóm tắt & Bẫy thi", "Summary & Traps"],
+      ["Mô phỏng & Nhiệm vụ", "Interactive Lab & Missions"],
+      ["Ví dụ (Gợi ý từng bước)", "Worked Examples (Hints)"],
+      ["Luyện phản xạ nhanh", "Rapid Reflex Drill"],
+      ["Bài tập rèn luyện", "Practice Problems"],
+      ["Từ vựng VI–EN", "Vocabulary VI–EN"],
+      ["Đề ôn tập 25 phút", "25-Min Review Test"],
+      ["☀️ Sáng", "☀️ Light"],
+      ["🌙 Tối", "🌙 Dark"],
+      ["📄 Xuất phiếu PDF (A4)", "📄 Export A4 PDF Sheet"],
+      ["↺ Đặt lại tiến độ học", "↺ Reset Learning Progress"],
+      ["← Trước", "← Prev"],
+      ["Tiếp theo →", "Next →"],
+      ["Nộp bài & Chấm điểm", "Submit & Grade"],
+      ["Làm lại", "Try Again"],
+      ["Bắt đầu", "Start"],
+      ["Thi thật", "Exam Mode"],
+      ["Chấm từng câu", "Instant Check"],
+      ["Đúng", "True"],
+      ["Sai", "False"]
+    ];
+
+    const V21_DOWNLOAD_NAME = "toan-12-c3-bai-tap-cuoi-chuong-3.html";
+    let v21Lang = 'vi';
+    let v21Videos = LESSON_VIDEOS.slice();
+    let v21ActiveIdx = v21Videos.length > 0 ? 0 : -1;
+    let v21Translating = false;
+    const V21_ORIG_HEAD = document.head.innerHTML;
+    const V21_ORIG_BODY = document.body.innerHTML;
+
+    function g(id) { return document.getElementById(id); }
+    function v21Typeset(el) {
+      try { if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise(el ? [el] : undefined).catch(() => {}); } catch (e) {}
+    }
+
+    function getActiveWebhookUrl() {
+      try {
+        const saved = localStorage.getItem(WEBHOOK_KEY);
+        if (saved && saved.trim()) return saved.trim();
+      } catch (e) {}
+      return DEFAULT_WEBHOOK_URL;
+    }
+
+    function setWebhookStatus(msg, isOk) {
+      const el = g('webhookStatusMsg');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      el.style.background = isOk ? 'var(--emerald-bg)' : 'var(--rose-bg)';
+      el.style.color = isOk ? 'var(--emerald-300)' : 'var(--rose-300)';
+      el.style.border = isOk ? '1px solid var(--emerald-bd)' : '1px solid var(--rose-bd)';
+    }
+
+    function refreshWebhookBadge() {
+      const url = getActiveWebhookUrl();
+      const badge = g('webhookBadge');
+      const inp = g('webhookUrlInput');
+      if (inp && !inp.value) inp.value = url;
+      if (!badge) return;
+      if (url) {
+        badge.textContent = v21Lang === 'en' ? '✅ Sheets Connected' : '✅ Đã kết nối Sheets';
+        badge.style.background = 'var(--emerald-bg)';
+        badge.style.color = 'var(--emerald-300)';
+        badge.style.borderColor = 'var(--emerald-bd)';
+      } else {
+        badge.textContent = v21Lang === 'en' ? 'No Sheets Link' : 'Chưa gắn link Sheets';
+        badge.style.background = 'var(--orange-bg)';
+        badge.style.color = 'var(--orange-600)';
+        badge.style.borderColor = 'var(--orange-bd)';
+      }
+    }
+
+    function sendPayloadToSheets(payload, isTest) {
+      const url = getActiveWebhookUrl();
+      if (!url) {
+        setWebhookStatus('⚠️ Chưa có link Google Apps Script. Hãy bấm "⚙️ Link Sheets (GV)" để dán link.', false);
+        return;
+      }
+      setWebhookStatus(isTest ? '⏳ Đang gửi thử 1 dòng dữ liệu về Google Sheets...' : '⏳ Đang gửi kết quả bài làm về Google Sheets...', true);
+      fetch(url, {
+        method: 'POST', mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      })
+      .then(() => setWebhookStatus(
+        isTest ? '✅ Đã gửi dòng kiểm tra thành công!' : `✅ Đã nộp điểm của ${payload.studentName} (${payload.studentClass}) về Google Sheets!`,
+        true
+      ))
+      .catch(err => setWebhookStatus('❌ Lỗi gửi về Google Sheets: ' + (err && err.message ? err.message : ''), false));
+    }
+
+    function initSheetsWebhookUI() {
+      try {
+        if (g('stuNameInput')) g('stuNameInput').value = localStorage.getItem(NAME_KEY) || '';
+        if (g('stuClassInput')) g('stuClassInput').value = localStorage.getItem(CLASS_KEY) || '';
+      } catch (e) {}
+
+      if (g('stuNameInput')) g('stuNameInput').addEventListener('input', e => { try { localStorage.setItem(NAME_KEY, e.target.value); } catch (err) {} });
+      if (g('stuClassInput')) g('stuClassInput').addEventListener('input', e => { try { localStorage.setItem(CLASS_KEY, e.target.value); } catch (err) {} });
+      if (g('btnToggleWebhookCfg') && g('webhookCfgPanel')) g('btnToggleWebhookCfg').addEventListener('click', () => g('webhookCfgPanel').classList.toggle('hidden'));
+
+      if (g('btnSaveWebhookUrl')) {
+        g('btnSaveWebhookUrl').addEventListener('click', () => {
+          const val = (g('webhookUrlInput') ? g('webhookUrlInput').value : '').trim();
+          try { if (val) localStorage.setItem(WEBHOOK_KEY, val); else localStorage.removeItem(WEBHOOK_KEY); } catch (e) {}
+          refreshWebhookBadge();
+          setWebhookStatus(val ? '✅ Đã lưu link Apps Script! Bấm "💾 Tải file index.html (Gắn cứng Video & Script)" ở tab Video để lưu vĩnh viễn.' : '⚠️ Đã xóa link tùy chỉnh.', true);
+        });
+      }
+
+      if (g('btnTestWebhook')) {
+        g('btnTestWebhook').addEventListener('click', () => {
+          sendPayloadToSheets({
+            lessonCode: LESSON_CODE, lessonTitle: LESSON_TITLE,
+            studentName: (g('stuNameInput') && g('stuNameInput').value.trim()) || 'Học sinh Test',
+            studentClass: (g('stuClassInput') && g('stuClassInput').value.trim()) || '12A1',
+            score: '10.00', detail: 'Dòng kiểm tra kết nối từ Pro LMS v2.1',
+            timestamp: new Date().toLocaleString('vi-VN')
+          }, true);
+        });
+      }
+
+      if (g('btnSubmitExam')) {
+        g('btnSubmitExam').addEventListener('click', e => {
+          const stuName = g('stuNameInput') ? g('stuNameInput').value.trim() : '';
+          const stuClass = g('stuClassInput') ? g('stuClassInput').value.trim() : '';
+          if (!stuName || !stuClass) {
+            e.stopImmediatePropagation();
+            setWebhookStatus('⚠️ Vui lòng nhập đầy đủ Họ và tên + Lớp của học sinh trước khi nộp bài!', false);
+            return;
+          }
+          setTimeout(() => {
+            const banner = g('scoreBanner');
+            const summaryTxt = banner ? banner.innerText.replace(/\s+/g, ' ').trim() : '';
+            const m = summaryTxt.match(/(\d+[,.]\d+)\s*\/\s*10/);
+            sendPayloadToSheets({
+              lessonCode: LESSON_CODE, lessonTitle: LESSON_TITLE,
+              studentName: stuName, studentClass: stuClass,
+              score: m ? m[1].replace(',', '.') : '', detail: summaryTxt,
+              progress: g('progPercent') ? g('progPercent').textContent : '',
+              timestamp: new Date().toLocaleString('vi-VN')
+            }, false);
+          }, 120);
+        }, true);
+      }
+      refreshWebhookBadge();
+    }
+
+    const sgkEl = g(V21_META.sgk_id);
+    const theoryEl = g(V21_META.theory_id);
+    const h1El = g('h1TitleEl');
+    const goalEl = g('heroGoalEl');
+
+    function setupDualPane(parentEl, enHtml, prefix) {
+      if (!parentEl || !enHtml) return null;
+      const viPane = document.createElement('div');
+      viPane.id = prefix + 'ViPane'; viPane.className = 'v21-vi-pane';
+      Array.from(parentEl.children).forEach(ch => viPane.appendChild(ch));
+      const enPane = document.createElement('div');
+      enPane.id = prefix + 'EnPane'; enPane.className = 'v21-en-pane';
+      enPane.style.display = 'none'; enPane.innerHTML = enHtml;
+      parentEl.appendChild(viPane); parentEl.appendChild(enPane);
+      return { viPane, enPane, typesetDone: false };
+    }
+
+    const sgkDual = setupDualPane(sgkEl, V21_META.en_sgk, 'v21Sgk');
+    const theoryDual = setupDualPane(theoryEl, V21_META.en_theory, 'v21Theory');
+    const viH1Snap = h1El ? h1El.innerHTML : '';
+    const viGoalSnap = goalEl ? goalEl.innerHTML : '';
+
+    function parseVideoSource(raw) {
+      if (!raw) return null;
+      let s = String(raw).trim();
+      const iframeSrc = s.match(/src=["']([^"']+)["']/i);
+      if (iframeSrc) s = iframeSrc[1].trim();
+      if (/^[A-Za-z0-9_-]{11}$/.test(s)) {
+        return { kind: 'yt', id: s, cleanUrl: 'https://youtu.be/' + s, embed: 'https://www.youtube-nocookie.com/embed/' + s + '?rel=0' };
+      }
+      const ytMatch = s.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:embed\/|shorts\/|live\/|v\/|watch\?(?:[^#&]*&)?v=))([A-Za-z0-9_-]{11})/i);
+      if (ytMatch) {
+        const id = ytMatch[1];
+        return { kind: 'yt', id, cleanUrl: 'https://youtu.be/' + id, embed: 'https://www.youtube-nocookie.com/embed/' + id + '?rel=0' };
+      }
+      const gdMatch = s.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([A-Za-z0-9_-]{15,})/i);
+      if (gdMatch) {
+        const id = gdMatch[1];
+        return { kind: 'gd', id, cleanUrl: 'https://drive.google.com/file/d/' + id + '/view', embed: 'https://drive.google.com/file/d/' + id + '/preview' };
+      }
+      if (/^https?:\/\/.+\.(mp4|webm|ogg)(\?.*)?$/i.test(s)) return { kind: 'mp4', id: s, cleanUrl: s, embed: s };
+      return null;
+    }
+
+    function renderV21Video() {
+      const isEn = (v21Lang === 'en');
+      if (g('videoTitleEl')) g('videoTitleEl').textContent = isEn ? V21_META.en_vid_title : V21_META.vi_vid_title;
+      if (g('btnExportHtmlWithVideo')) g('btnExportHtmlWithVideo').textContent = isEn ? '💾 Export index.html (Bake Video & Script)' : '💾 Tải file index.html (Gắn cứng Video & Script)';
+      if (g('vidPanelHead')) g('vidPanelHead').textContent = (isEn ? '📺 Lesson Video Playlist' : '📺 Danh sách Video bài giảng') + ' (' + v21Videos.length + ')';
+
+      const stage = g('videoStage');
+      if (stage) {
+        if (v21Videos.length > 0 && v21ActiveIdx >= 0 && v21ActiveIdx < v21Videos.length) {
+          const cur = v21Videos[v21ActiveIdx];
+          const parsed = parseVideoSource(cur.url);
+          if (parsed) {
+            if (parsed.kind === 'mp4') stage.innerHTML = `<video src="${parsed.embed.replace(/"/g, '&quot;')}" controls playsinline style="width:100%;height:100%;background:#000;"></video>`;
+            else stage.innerHTML = `<iframe src="${parsed.embed}" title="${cur.title.replace(/"/g, '&quot;')}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+          }
+        } else {
+          stage.innerHTML = `<div class="v21-placeholder-ico">▶</div><div style="font-size:15px;font-weight:800;margin-bottom:4px;">${isEn ? 'No videos embedded yet' : 'Chưa có video nào được nhúng'}</div><div style="font-size:12.5px;color:#cbd5e1;max-width:440px;">${isEn ? 'Paste a YouTube/Drive/MP4 link on the right and click “➕ Add Video”.' : 'Nhập tên phần (tuỳ chọn) và dán link YouTube, Shorts, Live, Google Drive hoặc MP4 vào khung bên phải, rồi bấm “➕ Thêm video”.'}</div>`;
+        }
+      }
+
+      const list = g('videoPlaylist');
+      if (!list) return;
+      if (v21Videos.length === 0) {
+        list.innerHTML = `<div style="font-size:12px;opacity:0.7;text-align:center;padding:10px 4px;">${isEn ? 'No videos in the playlist yet.' : 'Chưa có video nào trong danh sách.'}</div>`;
+      } else {
+        list.innerHTML = v21Videos.map((v, idx) =>
+          `<div class="vid-item ${idx === v21ActiveIdx ? 'active' : ''}" data-vidx="${idx}">` +
+          `<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${idx === v21ActiveIdx ? '▶ ' : ''}${idx + 1}. ${v.title.replace(/</g, '&lt;')}</span>` +
+          `<button type="button" class="vid-del" data-vdel="${idx}" title="Xóa">✕</button></div>`
+        ).join('');
+        list.querySelectorAll('.vid-item').forEach(el => el.addEventListener('click', e => {
+          if (e.target.closest('.vid-del')) return;
+          v21ActiveIdx = Number(el.dataset.vidx);
+          renderV21Video();
+        }));
+        list.querySelectorAll('.vid-del').forEach(btn => btn.addEventListener('click', e => {
+          e.stopPropagation();
+          const idx = Number(btn.dataset.vdel);
+          v21Videos.splice(idx, 1);
+          v21ActiveIdx = v21Videos.length === 0 ? -1 : Math.min(v21ActiveIdx, v21Videos.length - 1);
+          renderV21Video();
+        }));
+      }
+    }
+
+    function handleAddVideo() {
+      const inp = g('inpVidUrl'); if (!inp) return;
+      const urlVal = (inp.value || '').trim();
+      const errEl = g('videoErrMsg');
+      if (!urlVal) { if (errEl) errEl.textContent = 'Hãy dán link YouTube, Google Drive hoặc MP4.'; inp.focus(); return; }
+      const parsed = parseVideoSource(urlVal);
+      if (!parsed) { if (errEl) errEl.textContent = 'Link chưa đúng định dạng YouTube, Google Drive hoặc MP4.'; return; }
+      if (errEl) errEl.textContent = '';
+      const rawTitle = (g('inpVidTitle') ? g('inpVidTitle').value : '').trim();
+      v21Videos.push({ title: rawTitle || `Video bài giảng #${v21Videos.length + 1}`, url: parsed.cleanUrl });
+      v21ActiveIdx = v21Videos.length - 1;
+      if (g('inpVidTitle')) g('inpVidTitle').value = '';
+      inp.value = '';
+      renderV21Video();
+    }
+
+    if (g('btnAddVideo')) g('btnAddVideo').addEventListener('click', handleAddVideo);
+    if (g('inpVidUrl')) g('inpVidUrl').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); handleAddVideo(); } });
+
+    if (g('btnExportHtmlWithVideo')) {
+      g('btnExportHtmlWithVideo').addEventListener('click', () => {
+        const serializedVideos = JSON.stringify(v21Videos);
+        const serializedWebhook = JSON.stringify(getActiveWebhookUrl());
+        const stripInjected = s => String(s || '').replace(new RegExp('<scr' + 'ipt[^>]*data-bard-client-injected[^>]*>[\\s\\S]*?<\\/' + 'script>', 'gi'), '');
+        const cleanHead = stripInjected(V21_ORIG_HEAD);
+        const updatedBody = stripInjected(V21_ORIG_BODY)
+          .replace(/const LESSON_VIDEOS\s*=\s*\[[\s\S]*?\];/, 'const LESSON_VIDEOS = ' + serializedVideos + ';')
+          .replace(/const DEFAULT_WEBHOOK_URL\s*=\s*["'][^"']*["'];/, 'const DEFAULT_WEBHOOK_URL = ' + serializedWebhook + ';');
+        const fullDoc = '<!DOCTYPE html>\n<html lang="' + v21Lang + '">\n<head>' + cleanHead + '<\/head>\n<body>' + updatedBody + '<\/body>\n<\/html>';
+        const blob = new Blob([fullDoc], { type: 'text/html;charset=utf-8' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob); a.download = V21_DOWNLOAD_NAME;
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+      });
+    }
+
+    function v21TranslateStr(s) {
+      let out = s;
+      for (let i = 0; i < V21_PHRASES.length; i++) {
+        const p = V21_PHRASES[i];
+        if (out.indexOf(p[0]) !== -1) out = out.split(p[0]).join(p[1]);
+      }
+      return out;
+    }
+
+    function v21WalkNodes(root, toEn) {
+      if (!root) return;
+      const skipSel = 'script, style, code, mjx-container, .topbar-lang, .vocab-en, .vocab-ipa, .vocab-vi, .vocab-def, #videoTitleEl, #vidPanelHead, #videoPlaylist, #videoErrMsg, .v21-vi-pane, .v21-en-pane';
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode(n) {
+          const p = n.parentElement;
+          if (!p || p.closest(skipSel) || !n.nodeValue || !n.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      });
+      const nodes = []; let cur;
+      while ((cur = walker.nextNode())) nodes.push(cur);
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        if (n._v21Vi === undefined) n._v21Vi = n.nodeValue;
+        n.nodeValue = toEn ? v21TranslateStr(n._v21Vi) : n._v21Vi;
+      }
+    }
+
+    function v21ApplyLang(newLang) {
+      v21Translating = true;
+      try {
+        v21Lang = (newLang === 'en') ? 'en' : 'vi';
+        try { localStorage.setItem(LANG_KEY, v21Lang); } catch (e) {}
+        document.documentElement.lang = v21Lang;
+        const isEn = (v21Lang === 'en');
+        if (g('btnVI')) g('btnVI').classList.toggle('active', !isEn);
+        if (g('btnEN')) g('btnEN').classList.toggle('active', isEn);
+        if (h1El) h1El.innerHTML = isEn ? V21_META.en_h1 : viH1Snap;
+        if (goalEl) goalEl.innerHTML = isEn ? V21_META.en_goal : viGoalSnap;
+        if (sgkDual) {
+          sgkDual.viPane.style.display = isEn ? 'none' : '';
+          sgkDual.enPane.style.display = isEn ? '' : 'none';
+          if (isEn && !sgkDual.typesetDone) { sgkDual.typesetDone = true; v21Typeset(sgkDual.enPane); }
+        }
+        if (theoryDual) {
+          theoryDual.viPane.style.display = isEn ? 'none' : '';
+          theoryDual.enPane.style.display = isEn ? '' : 'none';
+          if (isEn && !theoryDual.typesetDone) { theoryDual.typesetDone = true; v21Typeset(theoryDual.enPane); }
+        }
+        if (goalEl) v21Typeset(goalEl);
+        renderV21Video(); refreshWebhookBadge(); v21WalkNodes(document.body, isEn);
+      } finally {
+        v21Translating = false;
+      }
+    }
+
+    if (g('btnVI')) g('btnVI').addEventListener('click', () => v21ApplyLang('vi'));
+    if (g('btnEN')) g('btnEN').addEventListener('click', () => v21ApplyLang('en'));
+
+    initSheetsWebhookUI();
+    renderV21Video();
+    try { if (localStorage.getItem(LANG_KEY) === 'en') v21ApplyLang('en'); } catch (e) {}
+  })();
+  </script></body>
+</html>
